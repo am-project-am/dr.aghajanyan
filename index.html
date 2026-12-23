@@ -1,4 +1,4 @@
-
+```html
 <!DOCTYPE html>
 <html lang="hy">
 <head>
@@ -12,682 +12,166 @@
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Armenian:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
 
 <style>
-:root {
-  --cream: #f8f7f2;
-  --white: #ffffff;
-  --green: #526b60;
-  --dark: #263d35;
-  --muted: #7d8980;
-  --gold: #b9a47c;
-  --soft: #eef1eb;
-  --border: #e5e8e0;
-  --shadow: 0 18px 50px rgba(38,61,53,.08);
+:root{
+  --cream:#f8f7f2;
+  --white:#fff;
+  --green:#526b60;
+  --dark:#263d35;
+  --muted:#7d8980;
+  --gold:#b9a47c;
+  --soft:#eef1eb;
+  --border:#e5e8e0;
+  --shadow:0 18px 50px rgba(38,61,53,.08);
 }
-
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
-
-html {
-  scroll-behavior: smooth;
-  scroll-padding-top: 100px;
-}
-
-body {
-  font-family: 'Noto Sans Armenian', sans-serif;
-  background: var(--cream);
-  color: var(--dark);
-  line-height: 1.8;
-  overflow-x: hidden;
-}
-
-a {
-  text-decoration: none;
-  color: inherit;
-}
-
-button, select {
-  font: inherit;
-}
-
-.container {
-  width: min(1160px, 90%);
-  margin: auto;
-}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{font-family:'Noto Sans Armenian',sans-serif;background:var(--cream);color:var(--dark);line-height:1.8;overflow-x:hidden}
+a{text-decoration:none;color:inherit}
+button,select,input{font:inherit}
+.container{width:min(1160px,90%);margin:auto}
 
 /* HEADER */
-
-header {
-  position: sticky;
-  top: 0;
-  z-index: 1000;
-  background: rgba(248,247,242,.94);
-  backdrop-filter: blur(15px);
-  border-bottom: 1px solid rgba(82,107,96,.12);
-}
-
-.navbar {
-  min-height: 82px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 25px;
-}
-
-.logo {
-  font-family: 'Playfair Display', serif;
-  font-size: 25px;
-  letter-spacing: 2px;
-  color: var(--dark);
-  white-space: nowrap;
-}
-
-.nav-links {
-  display: flex;
-  align-items: center;
-  gap: 25px;
-}
-
-.nav-links a {
-  font-size: 12px;
-  color: var(--dark);
-  transition: .3s;
-  white-space: nowrap;
-}
-
-.nav-links a:hover {
-  color: var(--gold);
-}
-
-.instagram-nav {
-  color: var(--green) !important;
-  font-weight: 600;
-}
-
-.language {
-  border: 1px solid var(--border);
-  background: transparent;
-  color: var(--dark);
-  padding: 8px 10px;
-  outline: none;
-  border-radius: 3px;
-  font-size: 12px;
-  cursor: pointer;
-}
-
-.menu-toggle {
-  display: none;
-  background: none;
-  border: 0;
-  color: var(--dark);
-  font-size: 25px;
-  cursor: pointer;
-}
+header{position:sticky;top:0;z-index:1000;background:rgba(248,247,242,.95);backdrop-filter:blur(15px);border-bottom:1px solid rgba(82,107,96,.12)}
+.navbar{min-height:80px;display:flex;justify-content:space-between;align-items:center;gap:20px}
+.logo{font-family:'Playfair Display',serif;font-size:26px;letter-spacing:2px;color:var(--dark)}
+.nav-links{display:flex;align-items:center;gap:21px}
+.nav-links a{font-size:11px;white-space:nowrap;transition:.3s}
+.nav-links a:hover{color:var(--gold)}
+.instagram-nav{color:var(--green)!important;font-weight:700}
+.language{border:1px solid var(--border);background:transparent;color:var(--dark);padding:7px 9px;outline:none;border-radius:3px;font-size:11px;cursor:pointer}
+.menu-toggle{display:none;background:none;border:0;color:var(--dark);font-size:26px;cursor:pointer}
 
 /* HERO */
+.hero{min-height:650px;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:55px;padding:75px 0}
+.eyebrow{color:var(--gold);letter-spacing:3px;font-size:11px;margin-bottom:18px;text-transform:uppercase}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(43px,5vw,67px);font-weight:400;line-height:1.2;margin-bottom:20px}
+.hero h2{font-size:17px;font-weight:400;color:var(--green);margin-bottom:20px}
+.hero p{font-size:14px;color:var(--muted);max-width:500px;line-height:2.1}
+.hero-buttons{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}
+.btn{display:inline-flex;justify-content:center;align-items:center;padding:13px 25px;background:var(--green);border:1px solid var(--green);color:white;font-size:12px;transition:.3s}
+.btn:hover{background:var(--dark);border-color:var(--dark);transform:translateY(-3px)}
+.btn-outline{background:transparent;color:var(--green)}
+.btn-outline:hover{color:white}
 
-.hero {
-  min-height: 650px;
-  display: grid;
-  grid-template-columns: 1.05fr .95fr;
-  align-items: center;
-  gap: 65px;
-  padding: 75px 0;
-}
+/* TWO PHOTOS */
+.portrait-gallery{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:center;max-width:500px;width:100%;margin-left:auto;animation:appear 1s ease both}
+.portrait-frame{position:relative;padding:9px;border:1px solid rgba(185,164,124,.7)}
+.portrait-frame:nth-child(2){margin-top:65px}
+.portrait-frame::before{content:"";position:absolute;top:-12px;right:-12px;width:65%;height:65%;border-top:1px solid var(--gold);border-right:1px solid var(--gold);z-index:-1}
+.portrait-frame img{display:block;width:100%;height:375px;object-fit:cover;object-position:center}
 
-.eyebrow {
-  color: var(--gold);
-  text-transform: uppercase;
-  letter-spacing: 3px;
-  font-size: 11px;
-  margin-bottom: 20px;
-}
-
-.hero h1 {
-  font-family: 'Playfair Display', serif;
-  font-size: clamp(42px, 5vw, 68px);
-  line-height: 1.2;
-  font-weight: 400;
-  margin-bottom: 20px;
-  color: var(--dark);
-}
-
-.hero h2 {
-  font-size: 17px;
-  font-weight: 400;
-  color: var(--green);
-  margin-bottom: 22px;
-}
-
-.hero p {
-  color: var(--muted);
-  font-size: 14px;
-  max-width: 510px;
-  line-height: 2.1;
-}
-
-.hero-buttons {
-  display: flex;
-  gap: 14px;
-  flex-wrap: wrap;
-  margin-top: 32px;
-}
-
-.btn {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  padding: 13px 25px;
-  background: var(--green);
-  color: white;
-  font-size: 12px;
-  border: 1px solid var(--green);
-  transition: .3s;
-}
-
-.btn:hover {
-  background: var(--dark);
-  border-color: var(--dark);
-  transform: translateY(-3px);
-}
-
-.btn-outline {
-  background: transparent;
-  color: var(--green);
-}
-
-.btn-outline:hover {
-  color: white;
-}
-
-.portrait-frame {
-  position: relative;
-  max-width: 440px;
-  margin-left: auto;
-  width: 100%;
-  padding: 13px;
-  border: 1px solid rgba(185,164,124,.65);
-  animation: imageAppear 1.2s ease both;
-}
-
-.portrait-frame::before {
-  content: "";
-  position: absolute;
-  top: -17px;
-  right: -17px;
-  width: 65%;
-  height: 65%;
-  border-top: 1px solid var(--gold);
-  border-right: 1px solid var(--gold);
-  z-index: -1;
-}
-
-.portrait-frame img {
-  display: block;
-  width: 100%;
-  height: 510px;
-  object-fit: cover;
-  object-position: center;
-}
-
-/* GENERAL */
-
-section {
-  padding: 95px 0;
-}
-
-.section-heading {
-  text-align: center;
-  margin-bottom: 50px;
-}
-
-.section-heading span {
-  color: var(--gold);
-  letter-spacing: 3px;
-  font-size: 10px;
-  text-transform: uppercase;
-}
-
-.section-heading h2 {
-  font-family: 'Playfair Display', serif;
-  font-size: 38px;
-  font-weight: 400;
-  margin-top: 10px;
-  color: var(--dark);
-}
-
-.section-heading p {
-  max-width: 600px;
-  margin: 12px auto 0;
-  color: var(--muted);
-  font-size: 13px;
-}
-
-.about {
-  background: var(--white);
-}
-
-.about-grid {
-  display: grid;
-  grid-template-columns: .7fr 1.3fr;
-  gap: 65px;
-  align-items: center;
-}
-
-.intro-mark {
-  min-height: 300px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background: var(--soft);
-  border: 1px solid var(--border);
-  color: var(--green);
-  font-family: 'Playfair Display', serif;
-  font-size: 90px;
-  letter-spacing: 4px;
-}
-
-.about-text h3 {
-  font-family: 'Playfair Display', serif;
-  font-size: 30px;
-  font-weight: 400;
-  margin-bottom: 18px;
-}
-
-.about-text p {
-  color: var(--muted);
-  font-size: 13px;
-  line-height: 2.2;
-}
+/* SECTION COMMON */
+section{padding:90px 0}
+.section-heading{text-align:center;margin-bottom:48px}
+.section-heading span{color:var(--gold);font-size:10px;letter-spacing:3px;text-transform:uppercase}
+.section-heading h2{font-family:'Playfair Display',serif;font-size:38px;font-weight:400;margin-top:10px}
+.section-heading p{font-size:13px;color:var(--muted);max-width:650px;margin:12px auto 0}
+.about{background:white}
+.about-grid{display:grid;grid-template-columns:.7fr 1.3fr;gap:60px;align-items:center}
+.intro-mark{min-height:290px;display:flex;align-items:center;justify-content:center;background:var(--soft);border:1px solid var(--border);font-family:'Playfair Display',serif;font-size:90px;letter-spacing:4px;color:var(--green)}
+.about-text h3{font-family:'Playfair Display',serif;font-size:30px;font-weight:400;margin-bottom:18px}
+.about-text p{font-size:13px;color:var(--muted);line-height:2.2}
 
 /* EXPERIENCE */
-
-.timeline {
-  max-width: 850px;
-  margin: auto;
-  position: relative;
-}
-
-.timeline::before {
-  content: "";
-  position: absolute;
-  left: 8px;
-  top: 10px;
-  bottom: 10px;
-  width: 1px;
-  background: #d8dfd6;
-}
-
-.timeline-item {
-  position: relative;
-  padding: 0 0 35px 38px;
-}
-
-.timeline-item::before {
-  content: "";
-  position: absolute;
-  left: 3px;
-  top: 9px;
-  width: 11px;
-  height: 11px;
-  border-radius: 50%;
-  background: var(--gold);
-  border: 2px solid var(--cream);
-}
-
-.timeline-date {
-  color: var(--gold);
-  font-size: 12px;
-  margin-bottom: 5px;
-}
-
-.timeline-item h3 {
-  font-size: 16px;
-  font-weight: 600;
-  margin-bottom: 5px;
-}
-
-.timeline-item p {
-  font-size: 13px;
-  color: var(--muted);
-}
+.timeline{max-width:850px;margin:auto;position:relative}
+.timeline:before{content:"";position:absolute;left:8px;top:10px;bottom:10px;width:1px;background:#d8dfd6}
+.timeline-item{position:relative;padding:0 0 32px 38px}
+.timeline-item:before{content:"";position:absolute;left:3px;top:9px;width:11px;height:11px;border-radius:50%;background:var(--gold);border:2px solid var(--cream)}
+.timeline-date{font-size:12px;color:var(--gold);margin-bottom:5px}
+.timeline-item h3{font-size:15px;font-weight:600;margin-bottom:5px}
+.timeline-item p{font-size:13px;color:var(--muted)}
 
 /* EDUCATION */
-
-.education {
-  background: var(--white);
-}
-
-.cards-grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 18px;
-}
-
-.info-card {
-  background: var(--cream);
-  border: 1px solid var(--border);
-  padding: 25px;
-  transition: .3s;
-}
-
-.info-card:hover {
-  transform: translateY(-5px);
-  box-shadow: var(--shadow);
-}
-
-.info-card .year {
-  color: var(--gold);
-  font-size: 12px;
-  margin-bottom: 8px;
-}
-
-.info-card h3 {
-  font-size: 14px;
-  line-height: 1.8;
-  margin-bottom: 5px;
-}
-
-.info-card p {
-  font-size: 12px;
-  color: var(--muted);
-}
+.education{background:white}
+.cards-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:17px}
+.info-card{padding:24px;background:var(--cream);border:1px solid var(--border);transition:.3s}
+.info-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.info-card .year{font-size:12px;color:var(--gold);margin-bottom:8px}
+.info-card h3{font-size:14px;line-height:1.8;margin-bottom:5px}
+.info-card p{font-size:12px;color:var(--muted)}
 
 /* INTERESTS */
-
-.interests {
-  background: var(--soft);
-}
-
-.interest-list {
-  display: flex;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 18px;
-}
-
-.interest-item {
-  border: 1px solid #d7dfd6;
-  background: rgba(255,255,255,.65);
-  padding: 18px 30px;
-  color: var(--green);
-  font-size: 13px;
-}
+.interests{background:var(--soft)}
+.interest-list{display:flex;justify-content:center;flex-wrap:wrap;gap:17px}
+.interest-item{background:rgba(255,255,255,.7);border:1px solid #d7dfd6;padding:17px 30px;color:var(--green);font-size:13px}
 
 /* SPEECHES */
-
-.speeches-list {
-  max-width: 850px;
-  margin: auto;
-  display: grid;
-  gap: 16px;
-}
-
-.speech {
-  background: white;
-  padding: 22px 25px;
-  border-left: 2px solid var(--gold);
-  box-shadow: 0 7px 25px rgba(38,61,53,.04);
-}
-
-.speech .year {
-  color: var(--gold);
-  font-size: 12px;
-}
-
-.speech p {
-  font-size: 13px;
-  margin-top: 5px;
-}
+.speeches-list{max-width:850px;margin:auto;display:grid;gap:15px}
+.speech{background:white;padding:21px 25px;border-left:2px solid var(--gold);box-shadow:0 7px 25px rgba(38,61,53,.04)}
+.speech .year{color:var(--gold);font-size:12px}
+.speech p{font-size:13px;margin-top:5px}
 
 /* CONFERENCES */
-
-.conferences {
-  background: var(--white);
-}
-
-.conference-tools {
-  max-width: 650px;
-  margin: 0 auto 30px;
-}
-
-.conference-tools input {
-  width: 100%;
-  border: 1px solid var(--border);
-  background: var(--cream);
-  padding: 15px 18px;
-  outline: none;
-  color: var(--dark);
-  font-family: inherit;
-  font-size: 13px;
-}
-
-.conference-tools input:focus {
-  border-color: var(--gold);
-}
-
-.conference-list {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 13px;
-}
-
-.conference-item {
-  padding: 17px 20px;
-  background: var(--cream);
-  border: 1px solid var(--border);
-  font-size: 12px;
-  line-height: 1.9;
-}
-
-.conference-item strong {
-  color: var(--gold);
-  display: block;
-  font-weight: 500;
-  margin-bottom: 4px;
-}
-
-.no-results {
-  display: none;
-  text-align: center;
-  color: var(--muted);
-  padding: 25px;
-  font-size: 13px;
-}
+.conferences{background:white}
+.conference-tools{max-width:650px;margin:0 auto 28px}
+.conference-tools input{width:100%;border:1px solid var(--border);background:var(--cream);padding:14px 18px;outline:none;color:var(--dark);font-size:13px}
+.conference-tools input:focus{border-color:var(--gold)}
+.conference-list{display:grid;grid-template-columns:repeat(2,1fr);gap:13px}
+.conference-item{padding:16px 19px;background:var(--cream);border:1px solid var(--border);font-size:12px;line-height:1.9}
+.conference-item strong{display:block;color:var(--gold);font-weight:500;margin-bottom:4px}
+.no-results{display:none;text-align:center;color:var(--muted);padding:25px;font-size:13px}
 
 /* SERVICES */
-
-.services-grid {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 15px;
-}
-
-.service-card {
-  min-height: 190px;
-  background: white;
-  border: 1px solid var(--border);
-  padding: 28px 20px;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  text-align: center;
-  transition: .3s;
-}
-
-.service-card:hover {
-  background: var(--soft);
-  transform: translateY(-5px);
-}
-
-.service-number {
-  color: var(--gold);
-  font-family: 'Playfair Display', serif;
-  font-size: 27px;
-  margin-bottom: 12px;
-}
-
-.service-card h3 {
-  font-size: 13px;
-  font-weight: 500;
-  line-height: 1.8;
-}
+.services-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}
+.service-card{min-height:185px;background:white;border:1px solid var(--border);padding:25px 18px;display:flex;flex-direction:column;justify-content:center;text-align:center;transition:.3s}
+.service-card:hover{background:var(--soft);transform:translateY(-5px)}
+.service-number{font-family:'Playfair Display',serif;font-size:27px;color:var(--gold);margin-bottom:10px}
+.service-card h3{font-size:13px;font-weight:500;line-height:1.8}
 
 /* CONTACT */
-
-.contact {
-  background: var(--dark);
-  color: white;
-}
-
-.contact .section-heading h2 {
-  color: white;
-}
-
-.contact .section-heading p {
-  color: #c2ccc5;
-}
-
-.contact-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 18px;
-}
-
-.contact-card {
-  padding: 30px 20px;
-  text-align: center;
-  border: 1px solid rgba(255,255,255,.17);
-}
-
-.contact-card span {
-  display: block;
-  color: var(--gold);
-  font-size: 11px;
-  letter-spacing: 1px;
-  margin-bottom: 10px;
-}
-
-.contact-card a,
-.contact-card p {
-  font-size: 14px;
-  color: white;
-}
-
-.contact-card a:hover {
-  color: var(--gold);
-}
-
-.contact-instagram {
-  margin-top: 30px;
-  text-align: center;
-}
-
-.contact-instagram a {
-  display: inline-block;
-  color: var(--gold);
-  border-bottom: 1px solid rgba(185,164,124,.5);
-  padding-bottom: 4px;
-  font-size: 13px;
-}
-
-.map-wrap {
-  margin-top: 35px;
-  border: 1px solid rgba(255,255,255,.15);
-  overflow: hidden;
-}
-
-.map-wrap iframe {
-  display: block;
-  width: 100%;
-  height: 300px;
-  border: 0;
-  filter: grayscale(35%);
-}
+.contact{background:var(--dark);color:white}
+.contact .section-heading h2{color:white}
+.contact .section-heading p{color:#c2ccc5}
+.contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.contact-card{padding:28px 20px;text-align:center;border:1px solid rgba(255,255,255,.17)}
+.contact-card span{display:block;color:var(--gold);font-size:11px;letter-spacing:1px;margin-bottom:10px}
+.contact-card a,.contact-card p{font-size:14px;color:white}
+.contact-card a:hover{color:var(--gold)}
+.contact-instagram{margin-top:28px;text-align:center}
+.contact-instagram a{display:inline-block;color:var(--gold);border-bottom:1px solid rgba(185,164,124,.5);padding-bottom:4px;font-size:13px}
+.map-wrap{margin-top:35px;border:1px solid rgba(255,255,255,.15);overflow:hidden}
+.map-wrap iframe{display:block;width:100%;height:300px;border:0;filter:grayscale(35%)}
 
 /* FOOTER */
-
-footer {
-  background: #1d302a;
-  color: #c6cec8;
-  text-align: center;
-  padding: 25px 15px;
-  font-size: 11px;
-}
-
-footer a {
-  color: var(--gold);
-}
+footer{background:#1d302a;color:#c6cec8;text-align:center;padding:24px 15px;font-size:11px}
+footer a{color:var(--gold)}
 
 /* ANIMATIONS */
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s ease}
+.reveal.visible{opacity:1;transform:translateY(0)}
+@keyframes appear{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
 
-.reveal {
-  opacity: 0;
-  transform: translateY(25px);
-  transition: opacity .8s ease, transform .8s ease;
+/* MOBILE */
+@media(max-width:1050px){
+  .nav-links{gap:12px}
+  .nav-links a{font-size:10px}
+  .portrait-frame img{height:330px}
+  .services-grid{grid-template-columns:repeat(2,1fr)}
 }
-
-.reveal.visible {
-  opacity: 1;
-  transform: translateY(0);
+@media(max-width:760px){
+  .navbar{min-height:72px}
+  .menu-toggle{display:block}
+  .nav-links{display:none;position:absolute;top:72px;left:0;right:0;padding:22px 5%;background:var(--cream);border-bottom:1px solid var(--border);flex-direction:column;align-items:flex-start;gap:16px}
+  .nav-links.open{display:flex}
+  .nav-links a{font-size:13px}
+  .hero{grid-template-columns:1fr;padding:55px 0;gap:42px}
+  .hero-content{text-align:center}
+  .hero p{margin:auto}
+  .hero-buttons{justify-content:center}
+  .portrait-gallery{margin:auto;max-width:450px;gap:12px}
+  .portrait-frame:nth-child(2){margin-top:35px}
+  .portrait-frame img{height:310px}
+  section{padding:68px 0}
+  .about-grid{grid-template-columns:1fr;gap:28px}
+  .intro-mark{min-height:200px;font-size:70px}
+  .cards-grid,.conference-list{grid-template-columns:1fr}
+  .contact-grid{grid-template-columns:1fr}
+  .section-heading h2{font-size:31px}
 }
-
-@keyframes imageAppear {
-  from { opacity: 0; transform: translateY(20px); }
-  to { opacity: 1; transform: translateY(0); }
-}
-
-/* RESPONSIVE */
-
-@media(max-width: 1000px) {
-  .nav-links { gap: 13px; }
-  .nav-links a { font-size: 11px; }
-  .hero { gap: 35px; }
-  .services-grid { grid-template-columns: repeat(2, 1fr); }
-}
-
-@media(max-width: 760px) {
-  .navbar { min-height: 72px; }
-  .menu-toggle { display: block; }
-  .nav-links {
-    display: none;
-    position: absolute;
-    top: 72px;
-    left: 0;
-    right: 0;
-    padding: 22px 5%;
-    background: var(--cream);
-    border-bottom: 1px solid var(--border);
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 17px;
-  }
-  .nav-links.open { display: flex; }
-  .nav-links a { font-size: 13px; }
-  .hero {
-    grid-template-columns: 1fr;
-    padding: 60px 0;
-    gap: 45px;
-  }
-  .hero-content { text-align: center; }
-  .hero p { margin: auto; }
-  .hero-buttons { justify-content: center; }
-  .portrait-frame { margin: auto; max-width: 390px; }
-  .portrait-frame img { height: 440px; }
-  section { padding: 70px 0; }
-  .about-grid { grid-template-columns: 1fr; gap: 30px; }
-  .intro-mark { min-height: 210px; font-size: 70px; }
-  .cards-grid, .conference-list { grid-template-columns: 1fr; }
-  .contact-grid { grid-template-columns: 1fr; }
-  .section-heading h2 { font-size: 31px; }
-}
-
-@media(max-width: 430px) {
-  .services-grid { grid-template-columns: 1fr; }
-  .portrait-frame img { height: 390px; }
-  .hero h1 { font-size: 42px; }
+@media(max-width:430px){
+  .services-grid{grid-template-columns:1fr}
+  .portrait-frame img{height:250px}
+  .hero h1{font-size:42px}
 }
 </style>
 </head>
@@ -697,9 +181,7 @@ footer a {
 <header>
   <div class="container navbar">
     <a href="#home" class="logo">AA.</a>
-
     <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
-
     <nav class="nav-links" id="navLinks">
       <a href="#home" data-i18n="navHome">Գլխավոր</a>
       <a href="#about" data-i18n="navAbout">Իմ մասին</a>
@@ -709,7 +191,6 @@ footer a {
       <a href="#services" data-i18n="navServices">Ծառայություններ</a>
       <a href="#contact" data-i18n="navContact">Կապ</a>
       <a class="instagram-nav" href="https://www.instagram.com/dr_aghajanyan/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
-
       <select class="language" id="languageSelect" aria-label="Choose language">
         <option value="hy">HY</option>
         <option value="ru">RU</option>
@@ -727,20 +208,20 @@ footer a {
     <div class="eyebrow" data-i18n="heroEyebrow">Մաշկաբանություն · Գեղագիտություն</div>
     <h1 data-i18n="doctorName">Աննա Աղաջանյան</h1>
     <h2 data-i18n="doctorSpecialty">Բժիշկ-մաշկավեներաբան</h2>
-    <p data-i18n="heroText">
-      Մասնագիտական մոտեցում, անհատական խնամք և ժամանակակից բժշկական գիտելիքներ՝ մաշկի առողջության և գեղեցկության համար։
-    </p>
+    <p data-i18n="heroText">Մասնագիտական մոտեցում, անհատական խնամք և ժամանակակից բժշկական գիտելիքներ՝ մաշկի առողջության և գեղեցկության համար։</p>
     <div class="hero-buttons">
       <a href="#contact" class="btn" data-i18n="contactButton">Կապ հաստատել</a>
       <a href="#about" class="btn btn-outline" data-i18n="aboutButton">Իմ մասին</a>
     </div>
   </div>
 
-  <div class="portrait-frame">
-    <img
-      src="https://cdn.shopify.com/s/files/1/0615/3410/9760/files/5285492423997990012.jpg?v=1798031176"
-      alt="Աննա Աղաջանյան"
-    >
+  <div class="portrait-gallery">
+    <div class="portrait-frame">
+      <img src="https://cdn.shopify.com/s/files/1/0615/3410/9760/files/5285492423997990012.jpg?v=1798031176" alt="Աննա Աղաջանյան">
+    </div>
+    <div class="portrait-frame">
+      <img src="https://cdn.shopify.com/s/files/1/0615/3410/9760/files/5287744223811675899.jpg?v=1798036394" alt="Աննա Աղաջանյան">
+    </div>
   </div>
 </section>
 
@@ -751,14 +232,11 @@ footer a {
       <span data-i18n="aboutEyebrow">Ծանոթություն</span>
       <h2 data-i18n="aboutTitle">Իմ մասին</h2>
     </div>
-
     <div class="about-grid reveal">
       <div class="intro-mark">AA</div>
       <div class="about-text">
         <h3 data-i18n="aboutName">Աննա Աղաջանյան</h3>
-        <p data-i18n="aboutText">
-          Բժիշկ-մաշկավեներաբան։ Մասնագիտական գործունեության ընթացքում կարևորում եմ յուրաքանչյուր պացիենտի անհատական մոտեցումը, ճշգրիտ ախտորոշումը և ժամանակակից բժշկական մեթոդների կիրառումը։ Իմ աշխատանքում համադրում եմ գիտական հիմքը, շարունակական կրթությունը և մաշկի առողջության նկատմամբ հոգատար վերաբերմունքը։
-        </p>
+        <p data-i18n="aboutText">Բժիշկ-մաշկավեներաբան։ Մասնագիտական գործունեության ընթացքում կարևորում եմ յուրաքանչյուր պացիենտի անհատական մոտեցումը, ճշգրիտ ախտորոշումը և ժամանակակից բժշկական մեթոդների կիրառումը։ Իմ աշխատանքում համադրում եմ գիտական հիմքը, շարունակական կրթությունը և մաշկի առողջության նկատմամբ հոգատար վերաբերմունքը։</p>
       </div>
     </div>
   </div>
@@ -771,7 +249,6 @@ footer a {
       <span data-i18n="experienceEyebrow">Մասնագիտական ուղի</span>
       <h2 data-i18n="experienceTitle">Աշխատանքային փորձ</h2>
     </div>
-
     <div class="timeline reveal" id="experienceList"></div>
   </div>
 </section>
@@ -783,7 +260,6 @@ footer a {
       <span data-i18n="educationEyebrow">Գիտելիք և զարգացում</span>
       <h2 data-i18n="educationTitle">Կրթություն</h2>
     </div>
-
     <div class="cards-grid reveal" id="educationList"></div>
   </div>
 </section>
@@ -818,11 +294,9 @@ footer a {
       <h2 data-i18n="conferenceTitle">Գիտաժողովներ և վերապատրաստումներ</h2>
       <p data-i18n="conferenceSubtitle">Մասնակցություն միջազգային և տեղական մասնագիտական միջոցառումներին։</p>
     </div>
-
     <div class="conference-tools reveal">
       <input type="search" id="conferenceSearch" placeholder="Որոնել գիտաժողով..." data-i18n-placeholder="searchPlaceholder">
     </div>
-
     <div class="conference-list reveal" id="conferenceList"></div>
     <div class="no-results" id="noResults" data-i18n="noResults">Արդյունքներ չեն գտնվել։</div>
   </div>
@@ -847,7 +321,6 @@ footer a {
       <h2 data-i18n="contactTitle">Կապ հաստատել</h2>
       <p data-i18n="contactSubtitle">Տեղեկությունների և այցի համար կարող եք կապ հաստատել։</p>
     </div>
-
     <div class="contact-grid reveal">
       <div class="contact-card">
         <span data-i18n="phoneLabel">Հեռախոս</span>
@@ -864,18 +337,11 @@ footer a {
     </div>
 
     <div class="contact-instagram">
-      <a href="https://www.instagram.com/dr_aghajanyan/" target="_blank" rel="noopener noreferrer">
-        Instagram · @dr_aghajanyan ↗
-      </a>
+      <a href="https://www.instagram.com/dr_aghajanyan/" target="_blank" rel="noopener noreferrer">Instagram · @dr_aghajanyan ↗</a>
     </div>
 
     <div class="map-wrap reveal">
-      <iframe
-        src="https://www.google.com/maps?q=Ֆուչիկի%2032,%20Երևան,%20Հայաստան&output=embed"
-        loading="lazy"
-        referrerpolicy="no-referrer-when-downgrade"
-        title="Location map">
-      </iframe>
+      <iframe src="https://www.google.com/maps?q=Ֆուչիկի%2032,%20Երևան,%20Հայաստան&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Location map"></iframe>
     </div>
   </div>
 </section>
@@ -888,157 +354,128 @@ footer a {
 </footer>
 
 <script>
-const translations = {
-hy: {
-  navHome:"Գլխավոր", navAbout:"Իմ մասին", navExperience:"Փորձ",
-  navEducation:"Կրթություն", navConferences:"Գիտաժողովներ",
-  navServices:"Ծառայություններ", navContact:"Կապ",
-  heroEyebrow:"Մաշկաբանություն · Գեղագիտություն",
-  doctorName:"Աննա Աղաջանյան", doctorSpecialty:"Բժիշկ-մաշկավեներաբան",
-  heroText:"Մասնագիտական մոտեցում, անհատական խնամք և ժամանակակից բժշկական գիտելիքներ՝ մաշկի առողջության և գեղեցկության համար։",
-  contactButton:"Կապ հաստատել", aboutButton:"Իմ մասին",
-  aboutEyebrow:"Ծանոթություն", aboutTitle:"Իմ մասին", aboutName:"Աննա Աղաջանյան",
-  aboutText:"Բժիշկ-մաշկավեներաբան։ Մասնագիտական գործունեության ընթացքում կարևորում եմ յուրաքանչյուր պացիենտի անհատական մոտեցումը, ճշգրիտ ախտորոշումը և ժամանակակից բժշկական մեթոդների կիրառումը։ Իմ աշխատանքում համադրում եմ գիտական հիմքը, շարունակական կրթությունը և մաշկի առողջության նկատմամբ հոգատար վերաբերմունքը։",
-  experienceEyebrow:"Մասնագիտական ուղի", experienceTitle:"Աշխատանքային փորձ",
-  educationEyebrow:"Գիտելիք և զարգացում", educationTitle:"Կրթություն",
-  interestsEyebrow:"Մասնագիտական ուղղություններ", interestsTitle:"Հետաքրքրություններ",
-  speechesEyebrow:"Գիտական գործունեություն", speechesTitle:"Զեկույցներ",
-  conferenceEyebrow:"Շարունակական կրթություն", conferenceTitle:"Գիտաժողովներ և վերապատրաստումներ",
-  conferenceSubtitle:"Մասնակցություն միջազգային և տեղական մասնագիտական միջոցառումներին։",
-  searchPlaceholder:"Որոնել գիտաժողով...", noResults:"Արդյունքներ չեն գտնվել։",
-  servicesEyebrow:"Մասնագիտական օգնություն", servicesTitle:"Ծառայություններ",
-  contactEyebrow:"Կապ և այց", contactTitle:"Կապ հաստատել",
-  contactSubtitle:"Տեղեկությունների և այցի համար կարող եք կապ հաստատել։",
-  phoneLabel:"Հեռախոս", addressLabel:"Հասցե", addressText:"Երևան, Ֆուչիկի 32",
-  specialtyLabel:"Մասնագիտություն", footerText:"Բոլոր իրավունքները պաշտպանված են։"
+const translations={
+hy:{
+navHome:"Գլխավոր",navAbout:"Իմ մասին",navExperience:"Փորձ",navEducation:"Կրթություն",navConferences:"Գիտաժողովներ",navServices:"Ծառայություններ",navContact:"Կապ",
+heroEyebrow:"Մաշկաբանություն · Գեղագիտություն",doctorName:"Աննա Աղաջանյան",doctorSpecialty:"Բժիշկ-մաշկավեներաբան",
+heroText:"Մասնագիտական մոտեցում, անհատական խնամք և ժամանակակից բժշկական գիտելիքներ՝ մաշկի առողջության և գեղեցկության համար։",
+contactButton:"Կապ հաստատել",aboutButton:"Իմ մասին",
+aboutEyebrow:"Ծանոթություն",aboutTitle:"Իմ մասին",aboutName:"Աննա Աղաջանյան",
+aboutText:"Բժիշկ-մաշկավեներաբան։ Մասնագիտական գործունեության ընթացքում կարևորում եմ յուրաքանչյուր պացիենտի անհատական մոտեցումը, ճշգրիտ ախտորոշումը և ժամանակակից բժշկական մեթոդների կիրառումը։ Իմ աշխատանքում համադրում եմ գիտական հիմքը, շարունակական կրթությունը և մաշկի առողջության նկատմամբ հոգատար վերաբերմունքը։",
+experienceEyebrow:"Մասնագիտական ուղի",experienceTitle:"Աշխատանքային փորձ",
+educationEyebrow:"Գիտելիք և զարգացում",educationTitle:"Կրթություն",
+interestsEyebrow:"Մասնագիտական ուղղություններ",interestsTitle:"Հետաքրքրություններ",
+speechesEyebrow:"Գիտական գործունեություն",speechesTitle:"Զեկույցներ",
+conferenceEyebrow:"Շարունակական կրթություն",conferenceTitle:"Գիտաժողովներ և վերապատրաստումներ",
+conferenceSubtitle:"Մասնակցություն միջազգային և տեղական մասնագիտական միջոցառումներին։",
+searchPlaceholder:"Որոնել գիտաժողով...",noResults:"Արդյունքներ չեն գտնվել։",
+servicesEyebrow:"Մասնագիտական օգնություն",servicesTitle:"Ծառայություններ",
+contactEyebrow:"Կապ և այց",contactTitle:"Կապ հաստատել",contactSubtitle:"Տեղեկությունների և այցի համար կարող եք կապ հաստատել։",
+phoneLabel:"Հեռախոս",addressLabel:"Հասցե",addressText:"Երևան, Ֆուչիկի 32",specialtyLabel:"Մասնագիտություն",footerText:"Բոլոր իրավունքները պաշտպանված են։"
 },
-ru: {
-  navHome:"Главная", navAbout:"Обо мне", navExperience:"Опыт",
-  navEducation:"Образование", navConferences:"Конференции",
-  navServices:"Услуги", navContact:"Контакты",
-  heroEyebrow:"Дерматология · Эстетика",
-  doctorName:"Анна Агаджанян", doctorSpecialty:"Врач-дерматовенеролог",
-  heroText:"Профессиональный подход, индивидуальная забота и современные медицинские знания для здоровья и красоты кожи.",
-  contactButton:"Связаться", aboutButton:"Обо мне",
-  aboutEyebrow:"Знакомство", aboutTitle:"Обо мне", aboutName:"Анна Агаджанян",
-  aboutText:"Врач-дерматовенеролог. В своей профессиональной деятельности я уделяю особое внимание индивидуальному подходу к каждому пациенту, точной диагностике и применению современных медицинских методов. В работе сочетаю научную основу, непрерывное обучение и внимательное отношение к здоровью кожи.",
-  experienceEyebrow:"Профессиональный путь", experienceTitle:"Опыт работы",
-  educationEyebrow:"Знания и развитие", educationTitle:"Образование",
-  interestsEyebrow:"Профессиональные направления", interestsTitle:"Интересы",
-  speechesEyebrow:"Научная деятельность", speechesTitle:"Доклады",
-  conferenceEyebrow:"Непрерывное образование", conferenceTitle:"Конференции и обучение",
-  conferenceSubtitle:"Участие в международных и местных профессиональных мероприятиях.",
-  searchPlaceholder:"Поиск конференции...", noResults:"Результаты не найдены.",
-  servicesEyebrow:"Профессиональная помощь", servicesTitle:"Услуги",
-  contactEyebrow:"Контакты и запись", contactTitle:"Связаться",
-  contactSubtitle:"Для получения информации и записи свяжитесь со мной.",
-  phoneLabel:"Телефон", addressLabel:"Адрес", addressText:"Ереван, Фучика 32",
-  specialtyLabel:"Специальность", footerText:"Все права защищены."
+ru:{
+navHome:"Главная",navAbout:"Обо мне",navExperience:"Опыт",navEducation:"Образование",navConferences:"Конференции",navServices:"Услуги",navContact:"Контакты",
+heroEyebrow:"Дерматология · Эстетика",doctorName:"Анна Агаджанян",doctorSpecialty:"Врач-дерматовенеролог",
+heroText:"Профессиональный подход, индивидуальная забота и современные медицинские знания для здоровья и красоты кожи.",
+contactButton:"Связаться",aboutButton:"Обо мне",
+aboutEyebrow:"Знакомство",aboutTitle:"Обо мне",aboutName:"Анна Агаджанян",
+aboutText:"Врач-дерматовенеролог. В своей профессиональной деятельности я уделяю особое внимание индивидуальному подходу к каждому пациенту, точной диагностике и применению современных медицинских методов. В работе сочетаю научную основу, непрерывное обучение и внимательное отношение к здоровью кожи.",
+experienceEyebrow:"Профессиональный путь",experienceTitle:"Опыт работы",
+educationEyebrow:"Знания и развитие",educationTitle:"Образование",
+interestsEyebrow:"Профессиональные направления",interestsTitle:"Интересы",
+speechesEyebrow:"Научная деятельность",speechesTitle:"Доклады",
+conferenceEyebrow:"Непрерывное образование",conferenceTitle:"Конференции и обучение",
+conferenceSubtitle:"Участие в международных и местных профессиональных мероприятиях.",
+searchPlaceholder:"Поиск конференции...",noResults:"Результаты не найдены.",
+servicesEyebrow:"Профессиональная помощь",servicesTitle:"Услуги",
+contactEyebrow:"Контакты и запись",contactTitle:"Связаться",contactSubtitle:"Для получения информации и записи свяжитесь со мной.",
+phoneLabel:"Телефон",addressLabel:"Адрес",addressText:"Ереван, Фучика 32",specialtyLabel:"Специальность",footerText:"Все права защищены."
 },
-en: {
-  navHome:"Home", navAbout:"About", navExperience:"Experience",
-  navEducation:"Education", navConferences:"Conferences",
-  navServices:"Services", navContact:"Contact",
-  heroEyebrow:"Dermatology · Aesthetics",
-  doctorName:"Anna Aghajanyan", doctorSpecialty:"Dermatologist-Venereologist",
-  heroText:"Professional approach, personalized care and modern medical knowledge for skin health and beauty.",
-  contactButton:"Contact", aboutButton:"About me",
-  aboutEyebrow:"Introduction", aboutTitle:"About me", aboutName:"Anna Aghajanyan",
-  aboutText:"Dermatologist-venereologist. In my professional practice, I value an individual approach to every patient, accurate diagnosis and the application of modern medical methods. My work combines scientific knowledge, continuous education and attentive care for skin health.",
-  experienceEyebrow:"Professional journey", experienceTitle:"Work experience",
-  educationEyebrow:"Knowledge and development", educationTitle:"Education",
-  interestsEyebrow:"Professional fields", interestsTitle:"Interests",
-  speechesEyebrow:"Scientific activity", speechesTitle:"Presentations",
-  conferenceEyebrow:"Continuous education", conferenceTitle:"Conferences and training",
-  conferenceSubtitle:"Participation in international and local professional events.",
-  searchPlaceholder:"Search conferences...", noResults:"No results found.",
-  servicesEyebrow:"Professional care", servicesTitle:"Services",
-  contactEyebrow:"Contact and appointments", contactTitle:"Get in touch",
-  contactSubtitle:"Please contact me for information and appointments.",
-  phoneLabel:"Phone", addressLabel:"Address", addressText:"32 Fuchik Street, Yerevan",
-  specialtyLabel:"Specialty", footerText:"All rights reserved."
+en:{
+navHome:"Home",navAbout:"About",navExperience:"Experience",navEducation:"Education",navConferences:"Conferences",navServices:"Services",navContact:"Contact",
+heroEyebrow:"Dermatology · Aesthetics",doctorName:"Anna Aghajanyan",doctorSpecialty:"Dermatologist-Venereologist",
+heroText:"Professional approach, personalized care and modern medical knowledge for skin health and beauty.",
+contactButton:"Contact",aboutButton:"About me",
+aboutEyebrow:"Introduction",aboutTitle:"About me",aboutName:"Anna Aghajanyan",
+aboutText:"Dermatologist-venereologist. In my professional practice, I value an individual approach to every patient, accurate diagnosis and the application of modern medical methods. My work combines scientific knowledge, continuous education and attentive care for skin health.",
+experienceEyebrow:"Professional journey",experienceTitle:"Work experience",
+educationEyebrow:"Knowledge and development",educationTitle:"Education",
+interestsEyebrow:"Professional fields",interestsTitle:"Interests",
+speechesEyebrow:"Scientific activity",speechesTitle:"Presentations",
+conferenceEyebrow:"Continuous education",conferenceTitle:"Conferences and training",
+conferenceSubtitle:"Participation in international and local professional events.",
+searchPlaceholder:"Search conferences...",noResults:"No results found.",
+servicesEyebrow:"Professional care",servicesTitle:"Services",
+contactEyebrow:"Contact and appointments",contactTitle:"Get in touch",contactSubtitle:"Please contact me for information and appointments.",
+phoneLabel:"Phone",addressLabel:"Address",addressText:"32 Fuchik Street, Yerevan",specialtyLabel:"Specialty",footerText:"All rights reserved."
 }
 };
 
-const data = {
-experience: {
-hy: [
- ["2024 — մինչ օրս","ՀՀ ԱՆ Մաշկաբանության ազգային կենտրոն","Բժիշկ-մաշկավեներաբան"],
- ["2022 — 2024","Վիտամեդ բժշկական կենտրոն","Բժիշկ-մաշկավեներաբան"],
- ["2021 — 2023","Դենտեքս բժշկական կենտրոն, ք. Ստեփանակերտ","Բժիշկ-մաշկավեներաբան"],
- ["2020 — 2021","Հանրապետական հիվանդանոց, ք. Ստեփանակերտ","Բժիշկ"]
-],
-ru: [
- ["2024 — настоящее время","Национальный центр дерматологии МЗ РА","Врач-дерматовенеролог"],
- ["2022 — 2024","Медицинский центр Витамед","Врач-дерматовенеролог"],
- ["2021 — 2023","Медицинский центр Дентекс, Степанакерт","Врач-дерматовенеролог"],
- ["2020 — 2021","Республиканская больница, Степанакерт","Врач"]
-],
-en: [
- ["2024 — Present","National Center of Dermatology, Ministry of Health of Armenia","Dermatologist-Venereologist"],
- ["2022 — 2024","Vitamed Medical Center","Dermatologist-Venereologist"],
- ["2021 — 2023","Dentex Medical Center, Stepanakert","Dermatologist-Venereologist"],
- ["2020 — 2021","Republican Hospital, Stepanakert","Physician"]
-]
+const data={
+experience:{
+hy:[
+["2024 — մինչ օրս","ՀՀ ԱՆ Մաշկաբանության ազգային կենտրոն","Բժիշկ-մաշկավեներաբան"],
+["2022 — 2024","Վիտամեդ բժշկական կենտրոն","Բժիշկ-մաշկավեներաբան"],
+["2021 — 2023","Դենտեքս բժշկական կենտրոն, ք. Ստեփանակերտ","Բժիշկ-մաշկավեներաբան"],
+["2020 — 2021","Հանրապետական հիվանդանոց, ք. Ստեփանակերտ","Բժիշկ"]],
+ru:[
+["2024 — настоящее время","Национальный центр дерматологии МЗ РА","Врач-дерматовенеролог"],
+["2022 — 2024","Медицинский центр Витамед","Врач-дерматовенеролог"],
+["2021 — 2023","Медицинский центр Дентекс, Степанакерт","Врач-дерматовенеролог"],
+["2020 — 2021","Республиканская больница, Степанакерт","Врач"]],
+en:[
+["2024 — Present","National Center of Dermatology, Ministry of Health of Armenia","Dermatologist-Venereologist"],
+["2022 — 2024","Vitamed Medical Center","Dermatologist-Venereologist"],
+["2021 — 2023","Dentex Medical Center, Stepanakert","Dermatologist-Venereologist"],
+["2020 — 2021","Republican Hospital, Stepanakert","Physician"]]
 },
-
-education: {
-hy: [
- ["2024","Պրիվոլժսկու անվան հետազոտական բժշկական համալսարան, ՌԴ","Դերմատոսկոպիա, օնկոդերմատոլոգիա"],
- ["2024","Երևանի Մխիթար Հերացու անվան պետական բժշկական համալսարան","Կոսմետոլոգիա"],
- ["2022 — 2024","Երևանի Մխիթար Հերացու անվան պետական բժշկական համալսարան","Մաշկավեներաբանություն"],
- ["2016 — 2021","Հայկական բժշկական ինստիտուտ","Ընդհանուր բժշկության ֆակուլտետ"],
- ["2013 — 2016","Հայ-ամերիկյան պետական բժշկական քոլեջ","Բուժական կոսմետոլոգիա"]
-],
-ru: [
- ["2024","Приволжский исследовательский медицинский университет, РФ","Дерматоскопия, онкодерматология"],
- ["2024","Ереванский государственный медицинский университет имени Мхитара Гераци","Косметология"],
- ["2022 — 2024","Ереванский государственный медицинский университет имени Мхитара Гераци","Дерматовенерология"],
- ["2016 — 2021","Армянский медицинский институт","Общая медицина"],
- ["2013 — 2016","Армяно-американский государственный медицинский колледж","Лечебная косметология"]
-],
-en: [
- ["2024","Privolzhsky Research Medical University, Russia","Dermatoscopy, Oncodermatology"],
- ["2024","Yerevan State Medical University after Mkhitar Heratsi","Cosmetology"],
- ["2022 — 2024","Yerevan State Medical University after Mkhitar Heratsi","Dermatovenereology"],
- ["2016 — 2021","Armenian Medical Institute","Faculty of General Medicine"],
- ["2013 — 2016","Armenian-American State Medical College","Medical Cosmetology"]
-]
+education:{
+hy:[
+["2024","Պրիվոլժսկու անվան հետազոտական բժշկական համալսարան, ՌԴ","Դերմատոսկոպիա, օնկոդերմատոլոգիա"],
+["2024","Երևանի Մխիթար Հերացու անվան պետական բժշկական համալսարան","Կոսմետոլոգիա"],
+["2022 — 2024","Երևանի Մխիթար Հերացու անվան պետական բժշկական համալսարան","Մաշկավեներաբանություն"],
+["2016 — 2021","Հայկական բժշկական ինստիտուտ","Ընդհանուր բժշկության ֆակուլտետ"],
+["2013 — 2016","Հայ-ամերիկյան պետական բժշկական քոլեջ","Բուժական կոսմետոլոգիա"]],
+ru:[
+["2024","Приволжский исследовательский медицинский университет, РФ","Дерматоскопия, онкодерматология"],
+["2024","Ереванский государственный медицинский университет имени Мхитара Гераци","Косметология"],
+["2022 — 2024","Ереванский государственный медицинский университет имени Мхитара Гераци","Дерматовенерология"],
+["2016 — 2021","Армянский медицинский институт","Общая медицина"],
+["2013 — 2016","Армяно-американский государственный медицинский колледж","Лечебная косметология"]],
+en:[
+["2024","Privolzhsky Research Medical University, Russia","Dermatoscopy, Oncodermatology"],
+["2024","Yerevan State Medical University after Mkhitar Heratsi","Cosmetology"],
+["2022 — 2024","Yerevan State Medical University after Mkhitar Heratsi","Dermatovenereology"],
+["2016 — 2021","Armenian Medical Institute","Faculty of General Medicine"],
+["2013 — 2016","Armenian-American State Medical College","Medical Cosmetology"]]
 },
-
-interests: {
+interests:{
 hy:["Օնկոմաշկաբանություն","Դերմատոսկոպիա"],
 ru:["Онкодерматология","Дерматоскопия"],
 en:["Oncodermatology","Dermatoscopy"]
 },
-
-speeches: {
+speeches:{
 hy:[
- ["2024","Պրոֆ. Հ.Ա. Կալամկարյանի անվան մաշկաբանության և օպտիկական ախտորոշման ասոցիացիայի XV միջազգային գիտագործնական համաժողով — «Վասկուլիտներ. ժամանակակից պատկերացումները»"],
- ["2024","Երևանյան VII դերմատոսկոպիական ընթերցումներ / Սանկտ Պետերբուրգի մաշկաբանության դպրոցի օրեր — «Կորյակային հիվանդության հոգեսոցիալական բեռը»"],
- ["2023","«Ձմեռային սրացումներ 2023» — «Հանգուցավոր քորպտիկ»"]
-],
+["2024","Պրոֆ. Հ.Ա. Կալամկարյանի անվան մաշկաբանության և օպտիկական ախտորոշման ասոցիացիայի XV միջազգային գիտագործնական համաժողով — «Վասկուլիտներ. ժամանակակից պատկերացումները»"],
+["2024","Երևանյան VII դերմատոսկոպիական ընթերցումներ / Սանկտ Պետերբուրգի մաշկաբանության դպրոցի օրեր — «Կորյակային հիվանդության հոգեսոցիալական բեռը»"],
+["2023","«Ձմեռային սրացումներ 2023» — «Հանգուցավոր քորպտիկ»"]],
 ru:[
- ["2024","XV международная научно-практическая конференция ассоциации дерматологии и оптической диагностики имени проф. Г.А. Каламкаряна — «Васкулиты: современные представления»"],
- ["2024","VII Ереванские дерматоскопические чтения / Дни Санкт-Петербургской школы дерматологии — «Психосоциальное бремя акне»"],
- ["2023","«Зимние обострения 2023» — «Узловатая почесуха»"]
-],
+["2024","XV международная научно-практическая конференция ассоциации дерматологии и оптической диагностики имени проф. Г.А. Каламкаряна — «Васкулиты: современные представления»"],
+["2024","VII Ереванские дерматоскопические чтения / Дни Санкт-Петербургской школы дерматологии — «Психосоциальное бремя акне»"],
+["2023","«Зимние обострения 2023» — «Узловатая почесуха»"]],
 en:[
- ["2024","XV International Scientific and Practical Conference of the Prof. H.A. Kalamkaryan Association of Dermatology and Optical Diagnostics — “Vasculitis: Modern Concepts”"],
- ["2024","Yerevan VII Dermatoscopy Readings / St. Petersburg Dermatology School Days — “The Psychosocial Burden of Acne”"],
- ["2023","“Winter Exacerbations 2023” — “Prurigo Nodularis”"]
-]
+["2024","XV International Scientific and Practical Conference of the Prof. H.A. Kalamkaryan Association of Dermatology and Optical Diagnostics — “Vasculitis: Modern Concepts”"],
+["2024","Yerevan VII Dermatoscopy Readings / St. Petersburg Dermatology School Days — “The Psychosocial Burden of Acne”"],
+["2023","“Winter Exacerbations 2023” — “Prurigo Nodularis”"]]
 },
-
-services: {
+services:{
 hy:["Մաշկաբանի խորհրդատվություն","Ներարկումային և ապարատային կոսմետոլոգիա","Դերմատոսկոպիական հետազոտություն","Խալերի և նորագոյացությունների ախտորոշում ու հեռացում"],
 ru:["Консультация дерматолога","Инъекционная и аппаратная косметология","Дерматоскопическое исследование","Диагностика и удаление родинок и новообразований"],
-en:["Dermatologist consultation","Injectable and аппарат-based cosmetology","Dermatoscopic examination","Diagnosis and removal of moles and skin growths"]
+en:["Dermatologist consultation","Injectable and device-based cosmetology","Dermatoscopic examination","Diagnosis and removal of moles and skin growths"]
 },
-
-conferences: [
+conferences:[
 ["2025","Paris","EADV Congress 2025"],
-["2024","Moscow","14-й Всероссийский форум Национального альянса дерматовенерологов и косметологов с международным участием"],
+["2024","Moscow","14 Всероссийский форум Национального альянса дерматовенерологов и косметологов с международным участием"],
 ["2024","Yerevan","«Տոպոգրաֆիկ մաշկաբանություն» — Ափերի և ներբանների ախտահարումները մաշկային հիվանդությունների ժամանակ"],
 ["2024","Yerevan","Երևանյան VI դերմատոսկոպիական ընթերցումներ"],
 ["2024","Yerevan · Tsaghkadzor","Ձմեռային սրացումներ"],
@@ -1077,138 +514,77 @@ conferences: [
 ]
 };
 
-const conferenceTranslations = {
-hy: data.conferences,
-ru: data.conferences.map(([year,place,title]) => [year,place,title]),
-en: data.conferences.map(([year,place,title]) => [year,place,title])
-};
-
-let currentLanguage = localStorage.getItem("annaLanguage") || "hy";
-
-function renderExperience(lang) {
-  document.getElementById("experienceList").innerHTML =
-    data.experience[lang].map(item => `
-      <div class="timeline-item">
-        <div class="timeline-date">${item[0]}</div>
-        <h3>${item[1]}</h3>
-        <p>${item[2]}</p>
-      </div>
-    `).join("");
+function renderExperience(lang){
+ document.getElementById("experienceList").innerHTML=data.experience[lang].map(item=>`
+ <div class="timeline-item">
+ <div class="timeline-date">${item[0]}</div>
+ <h3>${item[1]}</h3><p>${item[2]}</p>
+ </div>`).join("");
 }
-
-function renderEducation(lang) {
-  document.getElementById("educationList").innerHTML =
-    data.education[lang].map(item => `
-      <article class="info-card">
-        <div class="year">${item[0]}</div>
-        <h3>${item[1]}</h3>
-        <p>${item[2]}</p>
-      </article>
-    `).join("");
+function renderEducation(lang){
+ document.getElementById("educationList").innerHTML=data.education[lang].map(item=>`
+ <article class="info-card">
+ <div class="year">${item[0]}</div>
+ <h3>${item[1]}</h3><p>${item[2]}</p>
+ </article>`).join("");
 }
-
-function renderInterests(lang) {
-  document.getElementById("interestsList").innerHTML =
-    data.interests[lang].map(item => `
-      <div class="interest-item">${item}</div>
-    `).join("");
+function renderInterests(lang){
+ document.getElementById("interestsList").innerHTML=data.interests[lang].map(item=>`<div class="interest-item">${item}</div>`).join("");
 }
-
-function renderSpeeches(lang) {
-  document.getElementById("speechesList").innerHTML =
-    data.speeches[lang].map(item => `
-      <article class="speech">
-        <div class="year">${item[0]}</div>
-        <p>${item[1]}</p>
-      </article>
-    `).join("");
+function renderSpeeches(lang){
+ document.getElementById("speechesList").innerHTML=data.speeches[lang].map(item=>`
+ <article class="speech"><div class="year">${item[0]}</div><p>${item[1]}</p></article>`).join("");
 }
-
-function renderServices(lang) {
-  document.getElementById("servicesList").innerHTML =
-    data.services[lang].map((item,index) => `
-      <article class="service-card">
-        <div class="service-number">0${index+1}</div>
-        <h3>${item}</h3>
-      </article>
-    `).join("");
+function renderServices(lang){
+ document.getElementById("servicesList").innerHTML=data.services[lang].map((item,index)=>`
+ <article class="service-card"><div class="service-number">0${index+1}</div><h3>${item}</h3></article>`).join("");
 }
-
-function renderConferences() {
-  const query = document.getElementById("conferenceSearch").value.toLowerCase().trim();
-  const filtered = conferenceTranslations[currentLanguage].filter(item =>
-    item.join(" ").toLowerCase().includes(query)
-  );
-
-  document.getElementById("conferenceList").innerHTML =
-    filtered.map(item => `
-      <article class="conference-item">
-        <strong>${item[0]} · ${item[1]}</strong>
-        ${item[2]}
-      </article>
-    `).join("");
-
-  document.getElementById("noResults").style.display =
-    filtered.length ? "none" : "block";
+function renderConferences(){
+ const query=document.getElementById("conferenceSearch").value.toLowerCase().trim();
+ const filtered=data.conferences.filter(item=>item.join(" ").toLowerCase().includes(query));
+ document.getElementById("conferenceList").innerHTML=filtered.map(item=>`
+ <article class="conference-item"><strong>${item[0]} · ${item[1]}</strong>${item[2]}</article>`).join("");
+ document.getElementById("noResults").style.display=filtered.length?"none":"block";
 }
-
-function setLanguage(lang) {
-  currentLanguage = lang;
-  localStorage.setItem("annaLanguage", lang);
-  document.documentElement.lang = lang;
-
-  document.querySelectorAll("[data-i18n]").forEach(element => {
-    const key = element.getAttribute("data-i18n");
-    if (translations[lang][key]) {
-      element.textContent = translations[lang][key];
-    }
-  });
-
-  document.querySelectorAll("[data-i18n-placeholder]").forEach(element => {
-    const key = element.getAttribute("data-i18n-placeholder");
-    if (translations[lang][key]) {
-      element.placeholder = translations[lang][key];
-    }
-  });
-
-  renderExperience(lang);
-  renderEducation(lang);
-  renderInterests(lang);
-  renderSpeeches(lang);
-  renderServices(lang);
-  renderConferences();
+let currentLanguage=localStorage.getItem("annaLanguage")||"hy";
+function setLanguage(lang){
+ currentLanguage=lang;
+ localStorage.setItem("annaLanguage",lang);
+ document.documentElement.lang=lang;
+ document.querySelectorAll("[data-i18n]").forEach(element=>{
+  const key=element.getAttribute("data-i18n");
+  if(translations[lang][key])element.textContent=translations[lang][key];
+ });
+ document.querySelectorAll("[data-i18n-placeholder]").forEach(element=>{
+  const key=element.getAttribute("data-i18n-placeholder");
+  if(translations[lang][key])element.placeholder=translations[lang][key];
+ });
+ renderExperience(lang);
+ renderEducation(lang);
+ renderInterests(lang);
+ renderSpeeches(lang);
+ renderServices(lang);
+ renderConferences();
 }
-
-document.getElementById("languageSelect").value = currentLanguage;
-document.getElementById("languageSelect").addEventListener("change", event => {
-  setLanguage(event.target.value);
+document.getElementById("languageSelect").value=currentLanguage;
+document.getElementById("languageSelect").addEventListener("change",e=>setLanguage(e.target.value));
+document.getElementById("conferenceSearch").addEventListener("input",renderConferences);
+document.getElementById("menuToggle").addEventListener("click",()=>{
+ document.getElementById("navLinks").classList.toggle("open");
 });
-
-document.getElementById("conferenceSearch").addEventListener("input", renderConferences);
-
-document.getElementById("menuToggle").addEventListener("click", () => {
-  document.getElementById("navLinks").classList.toggle("open");
+document.querySelectorAll("#navLinks a").forEach(link=>{
+ link.addEventListener("click",()=>document.getElementById("navLinks").classList.remove("open"));
 });
-
-document.querySelectorAll("#navLinks a").forEach(link => {
-  link.addEventListener("click", () => {
-    document.getElementById("navLinks").classList.remove("open");
-  });
-});
-
-const observer = new IntersectionObserver(entries => {
-  entries.forEach(entry => {
-    if (entry.isIntersecting) {
-      entry.target.classList.add("visible");
-      observer.unobserve(entry.target);
-    }
-  });
-}, { threshold: 0.12 });
-
-document.querySelectorAll(".reveal").forEach(element => observer.observe(element));
-
-document.getElementById("currentYear").textContent = new Date().getFullYear();
-
+const observer=new IntersectionObserver(entries=>{
+ entries.forEach(entry=>{
+  if(entry.isIntersecting){
+   entry.target.classList.add("visible");
+   observer.unobserve(entry.target);
+  }
+ });
+},{threshold:.12});
+document.querySelectorAll(".reveal").forEach(element=>observer.observe(element));
+document.getElementById("currentYear").textContent=new Date().getFullYear();
 setLanguage(currentLanguage);
 </script>
 
