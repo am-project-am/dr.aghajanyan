@@ -40,6 +40,7 @@ button,input{font:inherit}
 .container{width:min(1160px,90%);margin:auto}
 .section{padding:100px 0}
 .center{text-align:center}
+
 .section-label{
 color:var(--gold);
 font-size:11px;
@@ -47,6 +48,7 @@ letter-spacing:3px;
 margin-bottom:13px;
 font-weight:600;
 }
+
 .section-title{
 font-family:'Playfair Display',serif;
 font-size:clamp(34px,5vw,48px);
@@ -54,6 +56,7 @@ font-weight:500;
 line-height:1.35;
 margin-bottom:20px;
 }
+
 .section-intro{
 max-width:680px;
 margin:auto;
@@ -87,6 +90,7 @@ font-family:'Playfair Display',serif;
 font-size:25px;
 letter-spacing:1px;
 }
+
 .logo span{color:var(--gold)}
 
 .nav-right{
@@ -247,33 +251,6 @@ height:100%;
 object-fit:cover;
 object-position:center;
 display:block;
-}
-
-.hero-stamp{
-position:absolute;
-bottom:20px;
-right:0;
-width:130px;
-height:130px;
-background:white;
-border-radius:50%;
-display:flex;
-flex-direction:column;
-align-items:center;
-justify-content:center;
-box-shadow:0 10px 35px rgba(0,0,0,.07);
-color:var(--green);
-}
-
-.hero-stamp strong{
-font-family:'Playfair Display',serif;
-font-size:32px;
-font-weight:500;
-}
-
-.hero-stamp span{
-font-size:9px;
-letter-spacing:1px;
 }
 
 /* ABOUT */
@@ -643,16 +620,9 @@ transform:translateY(0);
 
 @media(max-width:750px){
 .section{padding:75px 0}
-
 .navbar{height:72px}
-
-.menu-toggle{
-display:block;
-}
-
-.nav-right{
-gap:15px;
-}
+.menu-toggle{display:block}
+.nav-right{gap:15px}
 
 .nav-links{
 position:absolute;
@@ -690,15 +660,6 @@ margin-right:auto;
 width:275px;
 height:370px;
 }
-
-.hero-stamp{
-right:5px;
-bottom:0;
-width:110px;
-height:110px;
-}
-
-.hero-stamp strong{font-size:25px}
 
 .secondary-btn{margin:12px 0 0}
 
@@ -799,10 +760,6 @@ font-size:17px;
 <div class="hero-visual reveal">
 <div class="portrait-frame">
 <img src="https://cdn.shopify.com/s/files/1/0615/3410/9760/files/5285492423997990012.jpg?v=1798031176" alt="Anna Aghajanyan">
-</div>
-<div class="hero-stamp">
-<strong>AA</strong>
-<span>DERMATOLOGY</span>
 </div>
 </div>
 
@@ -974,6 +931,8 @@ loading="lazy">
 </div>
 </section>
 
+<!-- FOOTER -->
+
 <footer>
 <div class="container">
 <div class="footer-logo">ANNA AGHAJANYAN</div>
@@ -983,8 +942,6 @@ loading="lazy">
 </footer>
 
 <script>
-
-/* TRANSLATIONS */
 
 const translations = {
 
@@ -1037,8 +994,8 @@ experience:[
 ["2020 — 2021","Հանրապետական հիվանդանոց, ք. Ստեփանակերտ","Բժիշկ"]
 ],
 education:[
-["2024 — 2024","Պրիվոլժսկու անվան հետազոտական բժշկական համալսարան (ՌԴ)","Դերմատոսկոպիա, օնկոդերմատոլոգիա"],
-["2024 — 2024","Երևանի Մխիթար Հերացու անվան պետական բժշկական համալսարան","Կոսմետոլոգիա"],
+["2024","Պրիվոլժսկու անվան հետազոտական բժշկական համալսարան (ՌԴ)","Դերմատոսկոպիա, օնկոդերմատոլոգիա"],
+["2024","Երևանի Մխիթար Հերացու անվան պետական բժշկական համալսարան","Կոսմետոլոգիա"],
 ["2022 — 2024","Երևանի Մխիթար Հերացու անվան պետական բժշկական համալսարան","Մաշկավեներաբանություն"],
 ["2016 — 2021","Հայկական բժշկական ինստիտուտ","Ընդհանուր բժշկության ֆակուլտետ"],
 ["2013 — 2016","Հայ-ամերիկյան պետական բժշկական քոլեջ","Բուժական կոսմետոլոգիա"]
@@ -1106,8 +1063,8 @@ experience:[
 ["2020 — 2021","Республиканская больница, г. Степанакерт","Врач"]
 ],
 education:[
-["2024 — 2024","Приволжский исследовательский медицинский университет (РФ)","Дерматоскопия, онкодерматология"],
-["2024 — 2024","Ереванский государственный медицинский университет имени Мхитара Гераци","Косметология"],
+["2024","Приволжский исследовательский медицинский университет (РФ)","Дерматоскопия, онкодерматология"],
+["2024","Ереванский государственный медицинский университет имени Мхитара Гераци","Косметология"],
 ["2022 — 2024","Ереванский государственный медицинский университет имени Мхитара Гераци","Дерматовенерология"],
 ["2016 — 2021","Армянский медицинский институт","Факультет общей медицины"],
 ["2013 — 2016","Армяно-Американский государственный медицинский колледж","Лечебная косметология"]
@@ -1175,8 +1132,8 @@ experience:[
 ["2020 — 2021","Republican Hospital, Stepanakert","Doctor"]
 ],
 education:[
-["2024 — 2024","Privolzhsky Research Medical University, Russia","Dermoscopy, Oncodermatology"],
-["2024 — 2024","Yerevan State Medical University after Mkhitar Heratsi","Cosmetology"],
+["2024","Privolzhsky Research Medical University, Russia","Dermoscopy, Oncodermatology"],
+["2024","Yerevan State Medical University after Mkhitar Heratsi","Cosmetology"],
 ["2022 — 2024","Yerevan State Medical University after Mkhitar Heratsi","Dermatovenereology"],
 ["2016 — 2021","Armenian Medical Institute","General Medicine"],
 ["2013 — 2016","Armenian-American State Medical College","Medical Cosmetology"]
@@ -1194,14 +1151,13 @@ services:[
 "Diagnosis and Removal of Moles and Skin Neoplasms"
 ]
 }
-
 };
 
-/* CONFERENCE DATA */
+/* CONFERENCES */
 
 const conferences=[
 [2025,"Փարիզ","EADV congress 2025","Paris","EADV Congress 2025"],
-[2024,"Մոսկվա","14 ВСЕРОССИЙСКИЙ ФОРУМ НАЦИОНАЛЬНОГО АЛЬЯНСА ДЕРМАТОВЕНОРОЛОГОВ И КОСМЕТОЛОГОВ С МЕЖДУНАРОДНЫМ УЧАСТИЕМ","Moscow","14th All-Russian Forum of the National Alliance of Dermatovenereologists and Cosmetologists with International Participation"],
+[2024,"Մոսկվա","14 Всероссийский форум Национального альянса дерматовенерологов и косметологов с международным участием","Moscow","14th All-Russian Forum of the National Alliance of Dermatovenereologists and Cosmetologists"],
 [2024,"Երևան",'"Տոպոգրաֆիկ մաշկաբանություն"։ Ափերի և ներբանների ախտահարումները մաշկային հիվանդությունների ժամանակ',"Yerevan","Topographic Dermatology: Lesions of the Palms and Soles in Skin Diseases"],
 [2024,"Երևան","Երևանյան VI դերմատոսկոպիական ընթերցումներ","Yerevan","VI Yerevan Dermoscopy Readings"],
 [2024,"Երևան-Ծաղկաձոր","Ձմեռային սրացումներ","Yerevan-Tsaghkadzor","Winter Exacerbations"],
@@ -1213,15 +1169,14 @@ const conferences=[
 [2023,"Երևան","Продвинутое обучение по препаратам ABG LAB","Yerevan","Advanced Training on ABG LAB Products"],
 [2023,"Սոչի","Sochi Aesthetic Forum","Sochi","Sochi Aesthetic Forum"],
 [2023,"Երևան","Актуальные вопросы Дерматологии и научное обоснование применения комбинированных кортикостероидов","Yerevan","Current Issues in Dermatology and Scientific Rationale for Combined Corticosteroids"],
-[2023,"Երևան","Актуальные вопросы Дерматологии и научное обоснование применения комбинированных кортикостероидов","Yerevan","Current Issues in Dermatology and Scientific Rationale for Combined Corticosteroids"],
 [2022,"Մոսկվա","IECTC XI","Moscow","IECTC XI"],
 [2022,"Դուբայ","DUBAI DERMA","Dubai","Dubai Derma"],
 [2022,"Երևան","Как полиморфизм акне влияет на выбор терапии (Ducray)","Yerevan","How Acne Polymorphism Influences Treatment Choice (Ducray)"],
-[2022,"Երևան","Физиопатология женской эндокринной системы в разные возрастные периоды. Возрастные изменения и Anti-Age коррекция","Yerevan","Pathophysiology of the Female Endocrine System at Different Ages. Age-Related Changes and Anti-Age Correction"],
+[2022,"Երևան","Физиопатология женской эндокринной системы в разные возрастные периоды. Возрастные изменения и Anti-Age коррекция","Yerevan","Pathophysiology of the Female Endocrine System at Different Ages. Anti-Age Correction"],
 [2022,"Երևան","Аутоплазмотерапия. Современные технологии использования обогащенной тромбоцитами плазмы (PRP)","Yerevan","Autoplasma Therapy: Modern Technologies for Platelet-Rich Plasma (PRP)"],
 [2022,"Երևան","Որքինային մաշկախտները, պսորիազն ու պարապսորիազը մաշկաբանի պրակտիկայում","Yerevan","Lichen Disorders, Psoriasis and Parapsoriasis in Dermatological Practice"],
 [2022,"Թիֆլիս",'"IUSTI-2022" the 3d All-Russian Congress with international attendance',"Tbilisi","IUSTI-2022: 3rd All-Russian Congress with International Attendance"],
-[2022,"Թիֆլիս","New Vision University - TT-Targeted Treatment: Frontal Zone An Anatomic and Layered Approach in Aesthetics","Tbilisi","New Vision University: Targeted Treatment, Frontal Zone — An Anatomic and Layered Approach in Aesthetics"],
+[2022,"Թիֆլիս","New Vision University - TT-Targeted Treatment: Frontal Zone An Anatomic and Layered Approach in Aesthetics","Tbilisi","New Vision University: Targeted Treatment, Frontal Zone"],
 [2022,"Թիֆլիս","Kolkhida 16th International Caucasian Congress on Plastic Surgery and Dermatology","Tbilisi","Kolkhida 16th International Caucasian Congress on Plastic Surgery and Dermatology"],
 [2022,"Մոսկվա","IECTC XI Международный тренинг","Moscow","IECTC XI International Training"],
 [2022,"Երևան","Гидролипидный пилинг с эффектом биорепарации кожи","Yerevan","Hydrolipid Peeling with Skin Bioreparation Effect"],
@@ -1229,22 +1184,18 @@ const conferences=[
 [2022,"Երևան","Երևանյան երկրորդ դերմատոսկոպիական ընթերցումներ","Yerevan","II Yerevan Dermoscopy Readings"],
 [2022,"Երևան","Физиопатология женской эндокринной системы в разные возрастные периоды","Yerevan","Pathophysiology of the Female Endocrine System at Different Ages"],
 [2022,"Երևան","Гидролипидный пилинг с эффектом биорепарации кожи (PeachPeel)","Yerevan","Hydrolipid Peeling with Skin Bioreparation Effect (PeachPeel)"],
-[2022,"Երևան","Аутоплазмотерапия. Современные технологии использования обогащенной тромбоцитами плазмы (PRP)","Yerevan","Autoplasma Therapy: Modern Technologies for Platelet-Rich Plasma (PRP)"],
+[2022,"Երևան","Аутоплазмотерапия. Современные технологии использования обогащенной тромбоцитами плазмы (PRP)","Yerevan","Autoplasma Therapy: Modern Technologies for PRP"],
 [2022,"Երևան","Как полиморфизм акне влияет на выбор терапии","Yerevan","How Acne Polymorphism Influences Treatment Choice"],
 [2022,"Երևան","Dermaceutic: New generation of chemical peelings","Yerevan","Dermaceutic: New Generation of Chemical Peels"],
 [2021,"Երևան","Аутоплазмотерапия. Современные технологии использования обогащенной тромбоцитами плазмы (PRP), обогащенного тромбоцитами фибрина (PRF)","Yerevan","Autoplasma Therapy: Modern Technologies for PRP and PRF"],
-[2021,"Երևան",'Hyalual — "Идеальное сочетание компонентов для восстановления эстетического портрета пациента"',"Yerevan","Hyalual: The Ideal Combination of Components for Restoring the Patient's Aesthetic Profile"],
+[2021,"Երևան",'Hyalual — "Идеальное сочетание компонентов для восстановления эстетического портрета пациента"',"Yerevan","Hyalual: The Ideal Combination of Components"],
 [2021,"Երևան","Innovative Laser technologies in Modern Dermatology and Aesthetic Medicine","Yerevan","Innovative Laser Technologies in Modern Dermatology and Aesthetic Medicine"],
 [2021,"Երևան","Martinex — Объемное моделирование средней и нижней трети лица","Yerevan","Martinex: Volumetric Modeling of the Middle and Lower Face"],
 [2021,"Երևան","Mesotherapy and biorevitalization course by Bioformula products, Italy","Yerevan","Mesotherapy and Biorevitalization Course by Bioformula Products, Italy"],
-[2021,"Երևան","The mechanism of botulinum toxin injections from A to Z and full face botox treatment","Yerevan","The Mechanism of Botulinum Toxin Injections from A to Z and Full Face Botox Treatment"],
-[2021,"Երևան",'Hyalual — "Идеальное сочетание компонентов для восстановления эстетического портрета пациента"',"Yerevan","Hyalual: The Ideal Combination of Components for Restoring the Patient's Aesthetic Profile"],
-[2021,"Երևան","Innovative Laser technologies in Modern Dermatology and Aesthetic Medicine","Yerevan","Innovative Laser Technologies in Modern Dermatology and Aesthetic Medicine"],
-[2021,"Երևան","Cosmomed — Mesotherapy and biorevitalization course by Bioformula products, Italy","Yerevan","Cosmomed: Mesotherapy and Biorevitalization Course by Bioformula Products, Italy"],
 [2021,"Երևան","The mechanism of botulinum toxin injections from A to Z and full face botox treatment","Yerevan","The Mechanism of Botulinum Toxin Injections from A to Z and Full Face Botox Treatment"]
 ];
 
-/* LANGUAGE RENDERING */
+/* RENDER CONTENT */
 
 const languageSelect=document.getElementById('languageSelect');
 const conferenceList=document.getElementById('conferenceList');
@@ -1253,7 +1204,7 @@ const noResults=document.getElementById('noResults');
 
 let currentLanguage=localStorage.getItem('anna-language')||'hy';
 
-if(!translations[currentLanguage]) currentLanguage='hy';
+if(!translations[currentLanguage])currentLanguage='hy';
 
 function renderArray(containerId,items,type){
 const container=document.getElementById(containerId);
@@ -1309,20 +1260,19 @@ container.appendChild(card);
 
 function renderConferences(){
 const search=searchInput.value.toLowerCase();
-const lang=currentLanguage;
-
 conferenceList.innerHTML='';
 
-const filtered=conferences.filter(item=>{
-return item[0].toString().includes(search)||
+const filtered=conferences.filter(item=>
+item[0].toString().includes(search)||
 item[1].toLowerCase().includes(search)||
 item[2].toLowerCase().includes(search)||
-item[4].toLowerCase().includes(search);
-});
+item[4].toLowerCase().includes(search)||
+item[3].toLowerCase().includes(search)
+);
 
 filtered.forEach(item=>{
-const title=lang==='hy'?item[2]:lang==='ru'?item[2]:item[4];
-const city=lang==='hy'?item[1]:lang==='ru'?item[1]:item[3];
+const title=currentLanguage==='hy'?item[2]:currentLanguage==='ru'?item[2]:item[4];
+const city=currentLanguage==='hy'?item[1]:currentLanguage==='ru'?item[1]:item[3];
 
 const div=document.createElement('div');
 div.className='conference-item';
@@ -1361,6 +1311,7 @@ const data=translations[lang];
 
 document.querySelectorAll('[data-i18n]').forEach(element=>{
 const key=element.dataset.i18n;
+
 if(data[key]!==undefined){
 if(key==='name'){
 element.innerHTML=data[key];
@@ -1372,6 +1323,7 @@ element.textContent=data[key];
 
 document.querySelectorAll('[data-i18n-placeholder]').forEach(element=>{
 const key=element.dataset.i18nPlaceholder;
+
 if(data[key]!==undefined){
 element.placeholder=data[key];
 }
@@ -1391,6 +1343,8 @@ document.title=lang==='hy'
 ?'Анна Агаджанян | Дерматовенеролог'
 :'Anna Aghajanyan | Dermatovenereologist';
 }
+
+/* LANGUAGE SWITCHER */
 
 languageSelect.addEventListener('change',e=>{
 setLanguage(e.target.value);
