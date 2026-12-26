@@ -1,5 +1,4 @@
 
-```html
 <!DOCTYPE html>
 <html lang="hy">
 <head>
@@ -35,7 +34,6 @@ button,input{font:inherit}
 .section-title{font-family:'Playfair Display',serif;font-size:clamp(34px,5vw,48px);font-weight:500;line-height:1.35;margin-bottom:20px}
 .section-intro{max-width:680px;margin:auto;color:var(--muted);font-size:14px;font-weight:300}
 
-/* HEADER */
 header{position:fixed;top:0;left:0;width:100%;z-index:1000;background:rgba(248,247,242,.96);backdrop-filter:blur(15px);border-bottom:1px solid rgba(82,107,96,.1)}
 .navbar{height:82px;display:flex;justify-content:space-between;align-items:center}
 .logo{font-family:'Playfair Display',serif;font-size:25px;letter-spacing:1px}
@@ -48,7 +46,6 @@ header{position:fixed;top:0;left:0;width:100%;z-index:1000;background:rgba(248,2
 .language-select{background:white;border:1px solid var(--line);color:var(--dark);padding:9px 12px;font-size:11px;cursor:pointer;outline:none}
 .menu-toggle{display:none;border:0;background:none;font-size:27px;color:var(--dark);cursor:pointer}
 
-/* HERO */
 .hero{min-height:750px;padding:145px 0 85px;display:flex;align-items:center;position:relative;background:radial-gradient(circle at 85% 25%,#e7ebe1 0,transparent 32%),linear-gradient(120deg,#f8f7f2,#f1f2eb);overflow:hidden}
 .hero::before{content:"";position:absolute;width:520px;height:520px;border:1px solid rgba(185,164,124,.25);border-radius:50%;right:-170px;top:100px}
 .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:70px;position:relative;z-index:2}
@@ -64,7 +61,6 @@ header{position:fixed;top:0;left:0;width:100%;z-index:1000;background:rgba(248,2
 .portrait-frame{width:340px;height:440px;background:#e5e9df;border-radius:170px 170px 4px 4px;overflow:hidden;box-shadow:0 20px 60px rgba(38,61,53,.12)}
 .portrait-frame img{width:100%;height:100%;object-fit:cover;object-position:center;display:block}
 
-/* ABOUT */
 .intro{background:white}
 .intro-grid{display:grid;grid-template-columns:.7fr 1.3fr;gap:90px;align-items:center}
 .intro-mark{height:390px;background:var(--soft);position:relative;overflow:hidden;box-shadow:0 18px 45px rgba(38,61,53,.10)}
@@ -72,7 +68,6 @@ header{position:fixed;top:0;left:0;width:100%;z-index:1000;background:rgba(248,2
 @media(max-width:750px){.intro-mark{height:340px}}
 .intro-text p{font-size:14px;line-height:2.2;color:var(--muted);margin-bottom:17px}
 
-/* EXPERIENCE */
 .experience{background:var(--cream)}
 .timeline{margin:55px auto 0;max-width:850px}
 .timeline-item{display:grid;grid-template-columns:160px 1fr;gap:35px;padding:27px 0;border-bottom:1px solid var(--line)}
@@ -80,7 +75,6 @@ header{position:fixed;top:0;left:0;width:100%;z-index:1000;background:rgba(248,2
 .timeline-content h3{font-size:15px;font-weight:600;margin-bottom:7px}
 .timeline-content p{color:var(--muted);font-size:13px}
 
-/* EDUCATION */
 .education{background:white}
 .education-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:50px}
 .edu-card{padding:30px;border:1px solid var(--line);background:white;transition:.35s;min-height:165px}
@@ -89,7 +83,6 @@ header{position:fixed;top:0;left:0;width:100%;z-index:1000;background:rgba(248,2
 .edu-card h3{font-size:14px;margin-bottom:9px;line-height:1.8}
 .edu-card p{color:var(--muted);font-size:12px}
 
-/* INTERESTS */
 .interests{background:var(--soft)}
 .interest-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:40px}
 .interest-card{background:white;padding:35px;text-align:center;transition:.3s}
@@ -97,7 +90,6 @@ header{position:fixed;top:0;left:0;width:100%;z-index:1000;background:rgba(248,2
 .interest-icon{font-size:27px;color:var(--gold);margin-bottom:12px}
 .interest-card h3{font-family:'Playfair Display',serif;font-size:22px;font-weight:500}
 
-/* SPEECHES */
 .speeches{background:white}
 .speech-list{max-width:900px;margin:50px auto 0}
 .speech{padding:26px 30px;border-left:2px solid var(--gold);background:var(--cream);margin-bottom:15px}
@@ -105,7 +97,6 @@ header{position:fixed;top:0;left:0;width:100%;z-index:1000;background:rgba(248,2
 .speech h3{font-size:13px;line-height:2;margin-bottom:8px}
 .speech p{color:var(--muted);font-size:12px}
 
-/* CONFERENCES */
 .conferences{background:var(--cream)}
 .conference-tools{max-width:700px;margin:35px auto 25px}
 .conference-tools input{width:100%;padding:15px 18px;border:1px solid var(--line);outline:none;background:white;font-size:13px}
@@ -117,7 +108,6 @@ header{position:fixed;top:0;left:0;width:100%;z-index:1000;background:rgba(248,2
 .conference-info p{font-size:11px;color:var(--muted)}
 .no-results{text-align:center;padding:25px;color:var(--muted);display:none}
 
-/* SERVICES */
 .services{background:white}
 .service-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:50px}
 .service-card{border:1px solid var(--line);padding:35px;min-height:190px;transition:.35s}
@@ -125,7 +115,6 @@ header{position:fixed;top:0;left:0;width:100%;z-index:1000;background:rgba(248,2
 .service-number{font-family:'Playfair Display',serif;font-size:35px;color:#c5b797;margin-bottom:15px}
 .service-card h3{font-size:16px;font-weight:500}
 
-/* CONTACT */
 .contact{background:var(--dark);color:white}
 .contact .section-title{color:white}
 .contact .section-intro{color:#c2cdc5}
@@ -134,17 +123,16 @@ header{position:fixed;top:0;left:0;width:100%;z-index:1000;background:rgba(248,2
 .contact-item{border-bottom:1px solid rgba(255,255,255,.15);padding-bottom:20px}
 .contact-item span{display:block;color:#c4b28d;font-size:11px;margin-bottom:7px}
 .contact-item p,.contact-item a{font-size:14px;color:white}
+.contact-item a:hover{color:#c4b28d}
 .map{width:100%;min-height:330px;border:0;filter:grayscale(35%)}
 
-/* FOOTER */
 footer{background:#1d3029;color:#c6d0c9;padding:30px 0;text-align:center;font-size:11px}
 .footer-logo{font-family:'Playfair Display',serif;font-size:24px;color:white;margin-bottom:8px}
+footer a:hover{color:#c4b28d}
 
-/* ANIMATIONS */
 .reveal{opacity:0;transform:translateY(25px);transition:opacity .8s ease,transform .8s ease}
 .reveal.visible{opacity:1;transform:translateY(0)}
 
-/* RESPONSIVE */
 @media(max-width:1000px){
 .nav-links{gap:12px}
 .nav-links a{font-size:10px}
@@ -205,7 +193,6 @@ footer{background:#1d3029;color:#c6d0c9;padding:30px 0;text-align:center;font-si
 </div>
 </header>
 
-<!-- HERO -->
 <section class="hero" id="home">
 <div class="container hero-grid">
 <div class="hero-content reveal">
@@ -224,7 +211,6 @@ footer{background:#1d3029;color:#c6d0c9;padding:30px 0;text-align:center;font-si
 </div>
 </section>
 
-<!-- ABOUT -->
 <section class="section intro" id="about">
 <div class="container intro-grid">
 <div class="intro-mark reveal">
@@ -240,7 +226,6 @@ footer{background:#1d3029;color:#c6d0c9;padding:30px 0;text-align:center;font-si
 </div>
 </section>
 
-<!-- EXPERIENCE -->
 <section class="section experience" id="experience">
 <div class="container">
 <div class="center reveal">
@@ -252,7 +237,6 @@ footer{background:#1d3029;color:#c6d0c9;padding:30px 0;text-align:center;font-si
 </div>
 </section>
 
-<!-- EDUCATION -->
 <section class="section education" id="education">
 <div class="container">
 <div class="center reveal">
@@ -264,7 +248,6 @@ footer{background:#1d3029;color:#c6d0c9;padding:30px 0;text-align:center;font-si
 </div>
 </section>
 
-<!-- INTERESTS -->
 <section class="section interests">
 <div class="container">
 <div class="center reveal">
@@ -275,7 +258,6 @@ footer{background:#1d3029;color:#c6d0c9;padding:30px 0;text-align:center;font-si
 </div>
 </section>
 
-<!-- SPEECHES -->
 <section class="section speeches" id="speeches">
 <div class="container">
 <div class="center reveal">
@@ -287,7 +269,6 @@ footer{background:#1d3029;color:#c6d0c9;padding:30px 0;text-align:center;font-si
 </div>
 </section>
 
-<!-- CONFERENCES -->
 <section class="section conferences" id="conferences">
 <div class="container">
 <div class="center reveal">
@@ -303,7 +284,6 @@ footer{background:#1d3029;color:#c6d0c9;padding:30px 0;text-align:center;font-si
 </div>
 </section>
 
-<!-- SERVICES -->
 <section class="section services" id="services">
 <div class="container">
 <div class="center reveal">
@@ -315,7 +295,6 @@ footer{background:#1d3029;color:#c6d0c9;padding:30px 0;text-align:center;font-si
 </div>
 </section>
 
-<!-- CONTACT -->
 <section class="section contact" id="contact">
 <div class="container">
 <div class="center reveal">
@@ -331,7 +310,7 @@ footer{background:#1d3029;color:#c6d0c9;padding:30px 0;text-align:center;font-si
 </div>
 <div class="contact-item">
 <span data-i18n="phoneLabel">ՀԵՌԱԽՈՍ</span>
-<a href="tel:+37444498080">+37444498080</a>
+<a href="tel:8033">8033</a>
 </div>
 <div class="contact-item">
 <span data-i18n="specialtyLabel">ՄԱՍՆԱԳԻՏՈՒԹՅՈՒՆ</span>
@@ -343,7 +322,7 @@ footer{background:#1d3029;color:#c6d0c9;padding:30px 0;text-align:center;font-si
 </div>
 <div class="contact-item">
 <span>INSTAGRAM</span>
-<a href="https://www.instagram.com/dr_aghajanyanaxr/" target="_blank" rel="noopener noreferrer">@dr_aghajanyanaxr ↗</a>
+<a href="https://www.instagram.com/dr_aghajanyan/" target="_blank" rel="noopener noreferrer">@dr_aghajanyan ↗</a>
 </div>
 </div>
 <div class="reveal">
@@ -353,12 +332,11 @@ footer{background:#1d3029;color:#c6d0c9;padding:30px 0;text-align:center;font-si
 </div>
 </section>
 
-<!-- FOOTER -->
 <footer>
 <div class="container">
 <div class="footer-logo">ANNA AGHAJANYAN</div>
 <p data-i18n="footerSpecialty">Բժիշկ մաշկավեներաբան</p>
-<p style="margin-top:8px"><a href="https://www.instagram.com/dr_aghajanyanaxr/" target="_blank" rel="noopener noreferrer">Instagram · @dr_aghajanyanaxr ↗</a></p>
+<p style="margin-top:8px"><a href="https://www.instagram.com/dr_aghajanyan/" target="_blank" rel="noopener noreferrer">Instagram · @dr_aghajanyan ↗</a></p>
 <p style="margin-top:12px;">© <span id="year"></span> Anna Aghajanyan. <span data-i18n="rights">Բոլոր իրավունքները պաշտպանված են։</span></p>
 </div>
 </footer>
@@ -366,214 +344,116 @@ footer{background:#1d3029;color:#c6d0c9;padding:30px 0;text-align:center;font-si
 <script>
 const translations = {
 hy:{
-navAbout:"Իմ մասին",
-navExperience:"Փորձ",
-navEducation:"Կրթություն",
-navSpeeches:"Ելույթներ",
-navConferences:"Գիտաժողովներ",
-navServices:"Ծառայություններ",
-navContact:"Կապ",
-name:'Աննա <span>Աղաջանյան</span>',
-specialty:"Բժիշկ մաշկավեներաբան",
+navAbout:"Իմ մասին",navExperience:"Փորձ",navEducation:"Կրթություն",navSpeeches:"Ելույթներ",navConferences:"Գիտաժողովներ",navServices:"Ծառայություններ",navContact:"Կապ",
+name:'Աննա <span>Աղաջանյան</span>',specialty:"Բժիշկ մաշկավեներաբան",
 heroDescription:"Մաշկի առողջությունը, ճշգրիտ ախտորոշումը և մասնագիտական մոտեցումը՝ յուրաքանչյուր պացիենտի անհատական կարիքներին համապատասխան։",
-heroButton:"ԻՄ ԾԱՌԱՅՈՒԹՅՈՒՆՆԵՐԸ →",
-aboutButton:"ԻՄ ՄԱՍԻՆ",
-aboutLabel:"ABOUT ME",
-aboutTitle:"Մասնագիտական մոտեցում՝ մաշկի առողջությանը",
+heroButton:"ԻՄ ԾԱՌԱՅՈՒԹՅՈՒՆՆԵՐԸ →",aboutButton:"ԻՄ ՄԱՍԻՆ",
+aboutLabel:"ABOUT ME",aboutTitle:"Մասնագիտական մոտեցում՝ մաշկի առողջությանը",
 aboutP1:"Ես Աննա Աղաջանյանն եմ՝ բժիշկ մաշկավեներաբան։ Իմ մասնագիտական գործունեության հիմնական ուղղություններն են մաշկային հիվանդությունների ախտորոշումն ու բուժումը, դերմատոսկոպիան և օնկոմաշկաբանությունը։",
 aboutP2:"Մասնագիտական գիտելիքների շարունակական զարգացումը, միջազգային գիտաժողովներին մասնակցությունը և ժամանակակից բժշկական մոտեցումների ուսումնասիրությունն իմ աշխատանքի կարևոր մասն են։",
 aboutP3:"Յուրաքանչյուր պացիենտի նկատմամբ անհատական և պատասխանատու մոտեցումը բժշկական գործունեությանս առաջնահերթություններից է։",
-experienceLabel:"PROFESSIONAL JOURNEY",
-experienceTitle:"Մասնագիտական փորձ",
-experienceIntro:"Մասնագիտական գործունեություն և աշխատանքային փորձ։",
-educationTitle:"Կրթություն",
-educationIntro:"Բժշկական կրթություն և մասնագիտական վերապատրաստումներ։",
-interestsTitle:"Մասնագիտական հետաքրքրություններ",
-speechesTitle:"Գիտական ելույթներ",
+experienceLabel:"PROFESSIONAL JOURNEY",experienceTitle:"Մասնագիտական փորձ",experienceIntro:"Մասնագիտական գործունեություն և աշխատանքային փորձ։",
+educationTitle:"Կրթություն",educationIntro:"Բժշկական կրթություն և մասնագիտական վերապատրաստումներ։",
+interestsTitle:"Մասնագիտական հետաքրքրություններ",speechesTitle:"Գիտական ելույթներ",
 speechesIntro:"Մասնակցություն մասնագիտական գիտագործնական համաժողովներին՝ որպես զեկուցող։",
-conferencesTitle:"Մասնակցած կոնֆերանսները",
-conferencesIntro:"Միջազգային և տեղական մասնագիտական գիտաժողովներ, համաժողովներ և վերապատրաստումներ։",
-searchPlaceholder:"Որոնել կոնֆերանս կամ քաղաք...",
-noResults:"Արդյունքներ չեն գտնվել։",
-servicesTitle:"Ծառայություններ",
-servicesIntro:"Ծանոթացեք բժշկի կողմից մատուցվող հիմնական բժշկական ծառայություններին։ Ծառայությունների իրականացման հասցեն կարող եք տեսնել քարտեզի միջոցով։",
-contactTitle:"Կապ մեզ հետ",
-contactIntro:"Տեղեկությունների և այցի կազմակերպման համար կարող եք օգտվել ստորև ներկայացված կապի տվյալներից։",
-addressLabel:"ՀԱՍՑԵ",
-address:"Երևան, Ֆուչիկի 32",
-phoneLabel:"ՀԵՌԱԽՈՍ",
-specialtyLabel:"ՄԱՍՆԱԳԻՏՈՒԹՅՈՒՆ",
-visitLabel:"ԱՅՑԵԼՈՒԹՅՈՒՆ",
-mapLink:"Դիտել հասցեն քարտեզի վրա →",
-footerSpecialty:"Բժիշկ մաշկավեներաբան",
-rights:"Բոլոր իրավունքները պաշտպանված են։",
+conferencesTitle:"Մասնակցած կոնֆերանսները",conferencesIntro:"Միջազգային և տեղական մասնագիտական գիտաժողովներ, համաժողովներ և վերապատրաստումներ։",
+searchPlaceholder:"Որոնել կոնֆերանս կամ քաղաք...",noResults:"Արդյունքներ չեն գտնվել։",
+servicesTitle:"Ծառայություններ",servicesIntro:"Ծանոթացեք բժշկի կողմից մատուցվող հիմնական բժշկական ծառայություններին։ Ծառայությունների իրականացման հասցեն կարող եք տեսնել քարտեզի միջոցով։",
+contactTitle:"Կապ մեզ հետ",contactIntro:"Տեղեկությունների և այցի կազմակերպման համար կարող եք օգտվել ստորև ներկայացված կապի տվյալներից։",
+addressLabel:"ՀԱՍՑԵ",address:"Երևան, Ֆուչիկի 32",phoneLabel:"ՀԵՌԱԽՈՍ",specialtyLabel:"ՄԱՍՆԱԳԻՏՈՒԹՅՈՒՆ",visitLabel:"ԱՅՑԵԼՈՒԹՅՈՒՆ",mapLink:"Դիտել հասցեն քարտեզի վրա →",
+footerSpecialty:"Բժիշկ մաշկավեներաբան",rights:"Բոլոր իրավունքները պաշտպանված են։",
 experience:[
 ["2024 — առ այսօր","ՀՀ ԱՆ Մաշկաբանության ազգային կենտրոն","Բժիշկ-մաշկավեներաբան"],
 ["2022 — 2024","Վիտամեդ բժշկական կենտրոն","Բժիշկ-մաշկավեներաբան"],
 ["2021 — 2023","Դենտեքս բժշկական կենտրոն, ք. Ստեփանակերտ","Բժիշկ-մաշկավեներաբան"],
-["2020 — 2021","Հանրապետական հիվանդանոց, ք. Ստեփանակերտ","Բժիշկ"]
-],
+["2020 — 2021","Հանրապետական հիվանդանոց, ք. Ստեփանակերտ","Բժիշկ"]],
 education:[
 ["2024","Պրիվոլժսկու անվան հետազոտական բժշկական համալսարան (ՌԴ)","Դերմատոսկոպիա, օնկոդերմատոլոգիա"],
 ["2024","Երևանի Մխիթար Հերացու անվան պետական բժշկական համալսարան","Կոսմետոլոգիա"],
 ["2022 — 2024","Երևանի Մխիթար Հերացու անվան պետական բժշկական համալսարան","Մաշկավեներաբանություն"],
 ["2016 — 2021","Հայկական բժշկական ինստիտուտ","Ընդհանուր բժշկության ֆակուլտետ"],
-["2013 — 2016","Հայ-ամերիկյան պետական բժշկական քոլեջ","Բուժական կոսմետոլոգիա"]
-],
+["2013 — 2016","Հայ-ամերիկյան պետական բժշկական քոլեջ","Բուժական կոսմետոլոգիա"]],
 interests:["Օնկոմաշկաբանություն","Դերմատոսկոպիա"],
 speeches:[
 ["2024 թ.","Պրոֆ. Հ.Ա. Քալամքարյանի անվան մաշկավեներաբանության և մաշկի օպտիկական ախտորոշման ասոցիացիայի XV միջազգային գիտագործնական համաժողով","«Վասկուլիտներ. ժամանակակից պատկերացումները»"],
 ["2024 թ.","Երևանյան VII դերմատոսկոպիական ընթերցումներ. մաշկավեներաբանության Սանկտ Պետերբուրգյան դպրոցի օրերը Երևանում","Կորյակային հիվանդության հոգեսոցիալական բեռը"],
-["2023 թ.","Ձմեռային սրացումներ 2023","Հանգուցավոր քորպտիկ"]
-],
-services:[
-"Մաշկաբանի խորհրդատվություն",
-"Ներարկումային և ապարատային կոսմետոլոգիա",
-"Դերմատոսկոպիական հետազոտություն",
-"Խալերի և նորագոյացությունների ախտորոշում ու հեռացում"
-]
+["2023 թ.","Ձմեռային սրացումներ 2023","Հանգուցավոր քորպտիկ"]],
+services:["Մաշկաբանի խորհրդատվություն","Ներարկումային և ապարատային կոսմետոլոգիա","Դերմատոսկոպիական հետազոտություն","Խալերի և նորագոյացությունների ախտորոշում ու հեռացում"]
 },
-
 ru:{
-navAbout:"Обо мне",
-navExperience:"Опыт",
-navEducation:"Образование",
-navSpeeches:"Выступления",
-navConferences:"Конференции",
-navServices:"Услуги",
-navContact:"Контакты",
-name:'Анна <span>Агаджанян</span>',
-specialty:"Врач-дерматовенеролог",
+navAbout:"Обо мне",navExperience:"Опыт",navEducation:"Образование",navSpeeches:"Выступления",navConferences:"Конференции",navServices:"Услуги",navContact:"Контакты",
+name:'Анна <span>Агаджанян</span>',specialty:"Врач-дерматовенеролог",
 heroDescription:"Здоровье кожи, точная диагностика и профессиональный подход с учетом индивидуальных потребностей каждого пациента.",
-heroButton:"МОИ УСЛУГИ →",
-aboutButton:"ОБО МНЕ",
-aboutLabel:"ОБО МНЕ",
-aboutTitle:"Профессиональный подход к здоровью кожи",
+heroButton:"МОИ УСЛУГИ →",aboutButton:"ОБО МНЕ",
+aboutLabel:"ОБО МНЕ",aboutTitle:"Профессиональный подход к здоровью кожи",
 aboutP1:"Я Анна Агаджанян, врач-дерматовенеролог. Основные направления моей профессиональной деятельности — диагностика и лечение кожных заболеваний, дерматоскопия и онкодерматология.",
 aboutP2:"Постоянное совершенствование профессиональных знаний, участие в международных конференциях и изучение современных медицинских подходов являются важной частью моей работы.",
 aboutP3:"Индивидуальный и ответственный подход к каждому пациенту — один из главных приоритетов моей медицинской деятельности.",
-experienceLabel:"ПРОФЕССИОНАЛЬНЫЙ ПУТЬ",
-experienceTitle:"Профессиональный опыт",
-experienceIntro:"Профессиональная деятельность и опыт работы.",
-educationTitle:"Образование",
-educationIntro:"Медицинское образование и профессиональная подготовка.",
-interestsTitle:"Профессиональные интересы",
-speechesTitle:"Научные выступления",
-speechesIntro:"Участие в профессиональных научно-практических конференциях в качестве докладчика.",
-conferencesTitle:"Участие в конференциях",
-conferencesIntro:"Международные и местные профессиональные конференции, форумы и образовательные программы.",
-searchPlaceholder:"Поиск конференции или города...",
-noResults:"Результаты не найдены.",
-servicesTitle:"Услуги",
-servicesIntro:"Ознакомьтесь с основными медицинскими услугами врача. Адрес оказания услуг можно посмотреть на карте.",
-contactTitle:"Связаться с нами",
-contactIntro:"Для получения информации и организации визита воспользуйтесь указанными ниже контактными данными.",
-addressLabel:"АДРЕС",
-address:"Ереван, улица Фучика, 32",
-phoneLabel:"ТЕЛЕФОН",
-specialtyLabel:"СПЕЦИАЛЬНОСТЬ",
-visitLabel:"ПОСЕЩЕНИЕ",
-mapLink:"Посмотреть адрес на карте →",
-footerSpecialty:"Врач-дерматовенеролог",
-rights:"Все права защищены.",
+experienceLabel:"ПРОФЕССИОНАЛЬНЫЙ ПУТЬ",experienceTitle:"Профессиональный опыт",experienceIntro:"Профессиональная деятельность и опыт работы.",
+educationTitle:"Образование",educationIntro:"Медицинское образование и профессиональная подготовка.",
+interestsTitle:"Профессиональные интересы",speechesTitle:"Научные выступления",speechesIntro:"Участие в профессиональных научно-практических конференциях в качестве докладчика.",
+conferencesTitle:"Участие в конференциях",conferencesIntro:"Международные и местные профессиональные конференции, форумы и образовательные программы.",
+searchPlaceholder:"Поиск конференции или города...",noResults:"Результаты не найдены.",
+servicesTitle:"Услуги",servicesIntro:"Ознакомьтесь с основными медицинскими услугами врача. Адрес оказания услуг можно посмотреть на карте.",
+contactTitle:"Связаться с нами",contactIntro:"Для получения информации и организации визита воспользуйтесь указанными ниже контактными данными.",
+addressLabel:"АДРЕС",address:"Ереван, улица Фучика, 32",phoneLabel:"ТЕЛЕФОН",specialtyLabel:"СПЕЦИАЛЬНОСТЬ",visitLabel:"ПОСЕЩЕНИЕ",mapLink:"Посмотреть адрес на карте →",
+footerSpecialty:"Врач-дерматовенеролог",rights:"Все права защищены.",
 experience:[
 ["2024 — настоящее время","Национальный центр дерматологии МЗ РА","Врач-дерматовенеролог"],
 ["2022 — 2024","Медицинский центр Витамед","Врач-дерматовенеролог"],
 ["2021 — 2023","Медицинский центр Дентекс, г. Степанакерт","Врач-дерматовенеролог"],
-["2020 — 2021","Республиканская больница, г. Степанакерт","Врач"]
-],
+["2020 — 2021","Республиканская больница, г. Степанакерт","Врач"]],
 education:[
 ["2024","Приволжский исследовательский медицинский университет (РФ)","Дерматоскопия, онкодерматология"],
 ["2024","Ереванский государственный медицинский университет имени Мхитара Гераци","Косметология"],
 ["2022 — 2024","Ереванский государственный медицинский университет имени Мхитара Гераци","Дерматовенерология"],
 ["2016 — 2021","Армянский медицинский институт","Факультет общей медицины"],
-["2013 — 2016","Армяно-Американский государственный медицинский колледж","Лечебная косметология"]
-],
+["2013 — 2016","Армяно-Американский государственный медицинский колледж","Лечебная косметология"]],
 interests:["Онкодерматология","Дерматоскопия"],
 speeches:[
 ["2024 г.","XV международная научно-практическая конференция Ассоциации дерматовенерологии и оптической диагностики кожи имени проф. А.А. Каламкаряна","«Васкулиты: современные представления»"],
 ["2024 г.","VII Ереванские дерматоскопические чтения. Дни Санкт-Петербургской школы дерматовенерологии в Ереване","Психосоциальное бремя акне"],
-["2023 г.","Зимние обострения 2023","Узловатая почесуха"]
-],
-services:[
-"Консультация дерматолога",
-"Инъекционная и аппаратная косметология",
-"Дерматоскопическое исследование",
-"Диагностика и удаление родинок и новообразований"
-]
+["2023 г.","Зимние обострения 2023","Узловатая почесуха"]],
+services:["Консультация дерматолога","Инъекционная и аппаратная косметология","Дерматоскопическое исследование","Диагностика и удаление родинок и новообразований"]
 },
-
 en:{
-navAbout:"About me",
-navExperience:"Experience",
-navEducation:"Education",
-navSpeeches:"Presentations",
-navConferences:"Conferences",
-navServices:"Services",
-navContact:"Contact",
-name:'Anna <span>Aghajanyan</span>',
-specialty:"Dermatovenereologist",
+navAbout:"About me",navExperience:"Experience",navEducation:"Education",navSpeeches:"Presentations",navConferences:"Conferences",navServices:"Services",navContact:"Contact",
+name:'Anna <span>Aghajanyan</span>',specialty:"Dermatovenereologist",
 heroDescription:"Skin health, accurate diagnosis and a professional approach tailored to each patient's individual needs.",
-heroButton:"MY SERVICES →",
-aboutButton:"ABOUT ME",
-aboutLabel:"ABOUT ME",
-aboutTitle:"A professional approach to skin health",
+heroButton:"MY SERVICES →",aboutButton:"ABOUT ME",
+aboutLabel:"ABOUT ME",aboutTitle:"A professional approach to skin health",
 aboutP1:"I am Anna Aghajanyan, a dermatovenereologist. My main professional areas include the diagnosis and treatment of skin diseases, dermoscopy and oncodermatology.",
 aboutP2:"Continuous professional development, participation in international conferences and studying modern medical approaches are important parts of my work.",
 aboutP3:"An individual and responsible approach to every patient is one of the main priorities of my medical practice.",
-experienceLabel:"PROFESSIONAL JOURNEY",
-experienceTitle:"Professional Experience",
-experienceIntro:"Professional activity and work experience.",
-educationTitle:"Education",
-educationIntro:"Medical education and professional training.",
-interestsTitle:"Professional Interests",
-speechesTitle:"Scientific Presentations",
-speechesIntro:"Participation as a speaker in professional scientific and practical conferences.",
-conferencesTitle:"Conference Participation",
-conferencesIntro:"International and local professional conferences, forums and training programs.",
-searchPlaceholder:"Search conferences or cities...",
-noResults:"No results found.",
-servicesTitle:"Medical Services",
-servicesIntro:"Explore the main medical services provided by the doctor. The service location can be viewed on the map.",
-contactTitle:"Get in Touch",
-contactIntro:"For information and appointment arrangements, please use the contact details below.",
-addressLabel:"ADDRESS",
-address:"32 Fuchik Street, Yerevan",
-phoneLabel:"PHONE",
-specialtyLabel:"SPECIALTY",
-visitLabel:"LOCATION",
-mapLink:"View address on map →",
-footerSpecialty:"Dermatovenereologist",
-rights:"All rights reserved.",
+experienceLabel:"PROFESSIONAL JOURNEY",experienceTitle:"Professional Experience",experienceIntro:"Professional activity and work experience.",
+educationTitle:"Education",educationIntro:"Medical education and professional training.",
+interestsTitle:"Professional Interests",speechesTitle:"Scientific Presentations",speechesIntro:"Participation as a speaker in professional scientific and practical conferences.",
+conferencesTitle:"Conference Participation",conferencesIntro:"International and local professional conferences, forums and training programs.",
+searchPlaceholder:"Search conferences or cities...",noResults:"No results found.",
+servicesTitle:"Medical Services",servicesIntro:"Explore the main medical services provided by the doctor. The service location can be viewed on the map.",
+contactTitle:"Get in Touch",contactIntro:"For information and appointment arrangements, please use the contact details below.",
+addressLabel:"ADDRESS",address:"32 Fuchik Street, Yerevan",phoneLabel:"PHONE",specialtyLabel:"SPECIALTY",visitLabel:"LOCATION",mapLink:"View address on map →",
+footerSpecialty:"Dermatovenereologist",rights:"All rights reserved.",
 experience:[
 ["2024 — Present","National Center of Dermatology, Ministry of Health of Armenia","Dermatovenereologist"],
 ["2022 — 2024","Vitamed Medical Center","Dermatovenereologist"],
 ["2021 — 2023","Dentex Medical Center, Stepanakert","Dermatovenereologist"],
-["2020 — 2021","Republican Hospital, Stepanakert","Doctor"]
-],
+["2020 — 2021","Republican Hospital, Stepanakert","Doctor"]],
 education:[
 ["2024","Privolzhsky Research Medical University, Russia","Dermoscopy, Oncodermatology"],
 ["2024","Yerevan State Medical University after Mkhitar Heratsi","Cosmetology"],
 ["2022 — 2024","Yerevan State Medical University after Mkhitar Heratsi","Dermatovenereology"],
 ["2016 — 2021","Armenian Medical Institute","General Medicine"],
-["2013 — 2016","Armenian-American State Medical College","Medical Cosmetology"]
-],
+["2013 — 2016","Armenian-American State Medical College","Medical Cosmetology"]],
 interests:["Oncodermatology","Dermoscopy"],
 speeches:[
 ["2024","XV International Scientific and Practical Conference of the Prof. H.A. Kalamkaryan Association of Dermatovenereology and Optical Skin Diagnostics","Vasculitis: Modern Concepts"],
 ["2024","VII Yerevan Dermoscopy Readings. Days of the St. Petersburg School of Dermatovenereology in Yerevan","The Psychosocial Burden of Acne"],
-["2023","Winter Exacerbations 2023","Prurigo Nodularis"]
-],
-services:[
-"Dermatologist Consultation",
-"Injection and аппарат-based Cosmetology",
-"Dermoscopic Examination",
-"Diagnosis and Removal of Moles and Skin Neoplasms"
-]
+["2023","Winter Exacerbations 2023","Prurigo Nodularis"]],
+services:["Dermatologist Consultation","Injection and аппарат-based Cosmetology","Dermoscopic Examination","Diagnosis and Removal of Moles and Skin Neoplasms"]
 }
 };
 
-/* CONFERENCES */
 const conferences=[
 [2025,"Փարիզ","EADV congress 2025","Paris","EADV Congress 2025"],
 [2024,"Մոսկվա","14 Всероссийский форум Национального альянса дерматовенерологов и косметологов с международным участием","Moscow","14th All-Russian Forum of the National Alliance of Dermatovenereologists and Cosmetologists"],
@@ -614,13 +494,16 @@ const conferences=[
 [2021,"Երևան","The mechanism of botulinum toxin injections from A to Z and full face botox treatment","Yerevan","The Mechanism of Botulinum Toxin Injections from A to Z and Full Face Botox Treatment"]
 ];
 
-/* RENDER CONTENT */
 const languageSelect=document.getElementById('languageSelect');
 const conferenceList=document.getElementById('conferenceList');
 const searchInput=document.getElementById('conferenceSearch');
 const noResults=document.getElementById('noResults');
-let currentLanguage=localStorage.getItem('anna-language')||'hy';
-if(!translations[currentLanguage])currentLanguage='hy';
+let currentLanguage='hy';
+
+try{
+const savedLanguage=localStorage.getItem('anna-language');
+if(translations[savedLanguage])currentLanguage=savedLanguage;
+}catch(e){}
 
 function renderArray(containerId,items,type){
 const container=document.getElementById(containerId);
@@ -664,7 +547,7 @@ item[3].toLowerCase().includes(search)
 );
 filtered.forEach(item=>{
 const title=currentLanguage==='hy'?item[2]:currentLanguage==='ru'?item[2]:item[4];
-const city=currentLanguage==='hy'?item[1]:currentLanguage==='ru'?item[1]:item[3];
+const city=currentLanguage==='hy'||currentLanguage==='ru'?item[1]:item[3];
 const div=document.createElement('div');
 div.className='conference-item';
 const year=document.createElement('div');
@@ -686,7 +569,7 @@ noResults.style.display=filtered.length?'none':'block';
 function setLanguage(lang){
 if(!translations[lang])return;
 currentLanguage=lang;
-localStorage.setItem('anna-language',lang);
+try{localStorage.setItem('anna-language',lang);}catch(e){}
 document.documentElement.lang=lang;
 languageSelect.value=lang;
 const data=translations[lang];
@@ -699,7 +582,7 @@ else{element.textContent=data[key];}
 });
 document.querySelectorAll('[data-i18n-placeholder]').forEach(element=>{
 const key=element.dataset.i18nPlaceholder;
-if(data[key]!==undefined){element.placeholder=data[key];}
+if(data[key]!==undefined)element.placeholder=data[key];
 });
 renderArray('experienceList',data.experience,'experience');
 renderArray('educationList',data.education,'education');
@@ -710,10 +593,8 @@ renderConferences();
 document.title=lang==='hy'?'Աննա Աղաջանյան | Մաշկավեներաբան':lang==='ru'?'Анна Агаджанян | Дерматовенеролог':'Anna Aghajanyan | Dermatovenereologist';
 }
 
-/* LANGUAGE SWITCHER */
-languageSelect.addEventListener('change',e=>{setLanguage(e.target.value);});
+languageSelect.addEventListener('change',e=>setLanguage(e.target.value));
 
-/* MOBILE MENU */
 const menuButton=document.querySelector('.menu-toggle');
 const navLinks=document.querySelector('.nav-links');
 menuButton.addEventListener('click',()=>{
@@ -729,10 +610,8 @@ menuButton.textContent='☰';
 });
 });
 
-/* SEARCH */
 searchInput.addEventListener('input',renderConferences);
 
-/* ANIMATIONS */
 const observer=new IntersectionObserver(entries=>{
 entries.forEach(entry=>{
 if(entry.isIntersecting){
@@ -743,12 +622,8 @@ observer.unobserve(entry.target);
 },{threshold:.12});
 document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
 
-/* YEAR */
 document.getElementById('year').textContent=new Date().getFullYear();
-
-/* INITIAL LANGUAGE */
 setLanguage(currentLanguage);
 </script>
 </body>
 </html>
-```
